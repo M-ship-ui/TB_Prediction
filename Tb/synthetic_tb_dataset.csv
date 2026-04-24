@@ -1,0 +1,1501 @@
+Name,Age,Gender,Geographic_Location,History_of_TB_in_Family,Chronic_Diseases,Cough,Fever,Weight_Loss,Chest_Pain,Night_Sweats,coughing_blood,shortness_of_breath,back_pain_in_certain_parts,swollen_lymph_nodes,Chest_Xray_Results
+Lyric,79,Female,Suburban,No,Asthma,No,Yes,No,No,Yes,Yes,Yes,No,Yes,Normal
+Kasey,37,Female,Urban,No,Asthma,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,Suspected TB
+Leslie,60,Female,Urban,Yes,None,No,Yes,No,No,Yes,Yes,No,No,No,Suspected TB
+Gale,53,Female,Suburban,No,Hypertension,Yes,Yes,No,No,No,Yes,No,No,No,Abnormal
+Karter,73,Male,Rural,Yes,Hypertension,No,No,No,Yes,No,Yes,Yes,No,No,Abnormal
+Eli,20,Female,Suburban,Yes,Hypertension,No,No,Yes,Yes,No,Yes,Yes,Yes,Yes,Normal
+Sasha,65,Female,Suburban,No,Asthma,No,No,Yes,Yes,No,No,Yes,Yes,No,Suspected TB
+Chris,29,Other,Rural,Yes,None,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,Suspected TB
+Remington,62,Other,Urban,No,Hypertension,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Suspected TB
+Joey,64,Other,Suburban,Yes,HIV,Yes,No,Yes,Yes,Yes,Yes,No,Yes,No,Abnormal
+Dorian,51,Female,Urban,No,HIV,No,No,No,No,No,No,Yes,Yes,No,Normal
+Kelly,54,Other,Urban,Yes,None,No,No,No,No,No,No,No,No,No,Normal
+Sterling,33,Other,Urban,Yes,HIV,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Yes,Normal
+Valentine,64,Male,Urban,No,Hypertension,No,No,Yes,Yes,Yes,No,Yes,Yes,Yes,Abnormal
+Finley,72,Female,Suburban,No,Hypertension,No,Yes,Yes,Yes,No,No,No,No,No,Abnormal
+Nevada,24,Female,Rural,No,None,No,No,No,Yes,No,Yes,No,Yes,No,Normal
+Jesse,79,Other,Rural,Yes,HIV,No,No,Yes,Yes,No,No,No,No,No,Abnormal
+Arden,72,Male,Rural,No,Asthma,No,No,No,Yes,No,Yes,Yes,Yes,Yes,Normal
+Riley,73,Male,Urban,Yes,None,Yes,Yes,No,No,No,Yes,No,Yes,No,Normal
+Bailey,57,Other,Rural,Yes,Hypertension,No,No,No,No,No,Yes,No,Yes,No,Suspected TB
+Hollis,44,Other,Rural,Yes,Asthma,No,Yes,Yes,Yes,No,No,No,No,No,Abnormal
+Zaire,74,Male,Rural,Yes,None,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Abnormal
+Beau,52,Female,Urban,No,HIV,No,Yes,Yes,No,Yes,Yes,No,No,No,Abnormal
+Cameron,18,Male,Urban,Yes,Hypertension,Yes,No,No,No,Yes,Yes,No,No,Yes,Normal
+Tate,38,Male,Rural,No,Hypertension,No,No,No,Yes,Yes,Yes,Yes,No,No,Suspected TB
+Rylan,49,Other,Rural,No,Asthma,Yes,No,Yes,No,Yes,Yes,Yes,Yes,No,Normal
+Jean,52,Female,Rural,No,None,No,No,No,Yes,No,No,No,Yes,No,Abnormal
+Zane,23,Other,Rural,No,Hypertension,No,No,Yes,No,Yes,No,No,No,No,Abnormal
+Oaklyn,41,Female,Suburban,No,None,No,Yes,No,No,No,No,Yes,Yes,Yes,Abnormal
+Emery,59,Male,Rural,Yes,Diabetes,No,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Normal
+Sky,47,Other,Rural,Yes,HIV,No,Yes,No,No,No,No,No,Yes,Yes,Suspected TB
+Shiloh,78,Female,Urban,Yes,Hypertension,No,No,Yes,No,Yes,Yes,Yes,Yes,Yes,Normal
+Riley,66,Male,Urban,No,Asthma,No,Yes,Yes,No,Yes,No,No,Yes,No,Suspected TB
+Toby,23,Male,Rural,No,Hypertension,No,No,No,No,Yes,Yes,No,No,No,Normal
+Harley,23,Female,Urban,No,Hypertension,No,No,No,Yes,No,Yes,Yes,No,Yes,Abnormal
+Storm,41,Other,Suburban,Yes,Diabetes,No,No,Yes,No,Yes,No,Yes,Yes,No,Abnormal
+Remy,37,Other,Suburban,Yes,None,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes,Suspected TB
+Taylor,18,Male,Rural,Yes,Asthma,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Suspected TB
+Sasha,26,Female,Urban,No,Hypertension,Yes,Yes,No,Yes,No,Yes,No,No,Yes,Normal
+Austen,35,Other,Suburban,Yes,Asthma,No,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Normal
+Remy,24,Male,Urban,No,Diabetes,No,Yes,Yes,Yes,Yes,No,No,No,No,Normal
+Kennedy,49,Other,Suburban,No,None,Yes,Yes,No,Yes,Yes,No,Yes,Yes,No,Normal
+Chris,36,Other,Urban,No,HIV,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,Normal
+Cameron,34,Male,Urban,Yes,Asthma,Yes,No,No,No,Yes,No,Yes,Yes,No,Abnormal
+Sage,36,Male,Suburban,No,Asthma,Yes,Yes,No,Yes,Yes,No,No,No,No,Abnormal
+Taylor,33,Male,Rural,Yes,Asthma,No,Yes,No,Yes,Yes,No,Yes,Yes,No,Suspected TB
+Dakari,32,Male,Urban,No,HIV,No,No,No,No,No,No,No,Yes,No,Normal
+Marlow,76,Male,Suburban,Yes,None,No,No,No,No,No,No,No,No,Yes,Abnormal
+Jalen,72,Male,Urban,Yes,Asthma,No,No,Yes,No,No,No,Yes,Yes,No,Normal
+Tennessee,63,Male,Rural,Yes,None,Yes,Yes,No,Yes,No,No,No,Yes,No,Normal
+Nova,68,Other,Suburban,No,HIV,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Suspected TB
+Shawn,59,Female,Urban,Yes,Asthma,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,Normal
+Lane,18,Female,Suburban,Yes,None,Yes,Yes,No,Yes,No,Yes,No,Yes,No,Suspected TB
+Ellis,72,Male,Rural,Yes,Asthma,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Abnormal
+Zaire,28,Female,Suburban,No,Hypertension,No,No,Yes,No,Yes,No,Yes,No,No,Abnormal
+Noah,58,Male,Suburban,No,Diabetes,No,No,Yes,Yes,Yes,Yes,No,Yes,Yes,Suspected TB
+Sky,35,Other,Urban,No,None,No,No,Yes,Yes,Yes,No,Yes,No,No,Abnormal
+Sawyer,59,Other,Suburban,No,Diabetes,No,No,No,No,Yes,No,No,No,No,Abnormal
+Linden,51,Other,Rural,Yes,Diabetes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Normal
+Gentry,54,Male,Suburban,No,Diabetes,No,No,Yes,No,No,No,No,No,No,Suspected TB
+Justice,63,Female,Urban,No,Asthma,Yes,No,No,Yes,No,Yes,Yes,No,No,Suspected TB
+Ashton,75,Other,Suburban,No,HIV,No,No,Yes,Yes,No,Yes,No,No,No,Suspected TB
+Kit,71,Male,Rural,No,Diabetes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Abnormal
+Hayden,72,Male,Rural,Yes,None,No,No,No,No,Yes,No,Yes,No,No,Abnormal
+Ashton,59,Female,Rural,No,None,No,No,Yes,No,Yes,No,No,Yes,No,Normal
+Daryl,20,Male,Suburban,No,Hypertension,No,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Normal
+Milan,22,Other,Rural,Yes,None,No,No,No,No,Yes,No,No,No,Yes,Suspected TB
+Monroe,51,Male,Suburban,Yes,HIV,No,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Suspected TB
+Dakota,55,Male,Urban,Yes,HIV,No,No,No,No,Yes,No,Yes,Yes,No,Abnormal
+Blaze,64,Female,Suburban,Yes,Diabetes,No,No,No,No,No,No,Yes,No,No,Normal
+Terry,76,Male,Urban,No,None,Yes,Yes,No,No,Yes,No,Yes,Yes,Yes,Abnormal
+Sawyer,27,Other,Urban,No,HIV,No,No,No,Yes,No,No,Yes,Yes,Yes,Suspected TB
+Izzy,23,Male,Rural,Yes,Asthma,Yes,Yes,Yes,Yes,No,Yes,No,Yes,No,Abnormal
+Luca,50,Male,Urban,Yes,None,No,Yes,Yes,Yes,No,Yes,No,Yes,Yes,Suspected TB
+Chris,68,Other,Urban,Yes,Diabetes,No,Yes,No,No,Yes,No,Yes,No,Yes,Suspected TB
+Tory,32,Other,Rural,No,Diabetes,Yes,No,Yes,Yes,No,Yes,Yes,Yes,No,Normal
+Lennon,30,Female,Urban,Yes,Diabetes,No,Yes,Yes,Yes,No,No,No,Yes,Yes,Suspected TB
+Ashton,49,Other,Urban,No,Hypertension,Yes,No,No,No,Yes,Yes,Yes,Yes,Yes,Normal
+Camden,74,Female,Urban,Yes,Diabetes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,Suspected TB
+Remy,68,Male,Suburban,Yes,None,No,Yes,No,No,No,Yes,Yes,No,No,Normal
+Sasha,18,Male,Urban,No,HIV,No,Yes,No,No,Yes,Yes,No,Yes,Yes,Abnormal
+Toby,63,Male,Rural,No,HIV,Yes,No,Yes,No,Yes,No,No,Yes,No,Normal
+Noah,62,Male,Suburban,No,None,No,No,Yes,No,No,Yes,No,No,No,Normal
+Quincy,53,Male,Suburban,No,None,No,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Abnormal
+West,33,Other,Rural,Yes,Diabetes,Yes,No,Yes,No,Yes,Yes,Yes,No,No,Normal
+Eden,38,Other,Rural,Yes,Asthma,Yes,No,No,No,Yes,Yes,Yes,Yes,No,Normal
+Nico,34,Male,Rural,Yes,None,No,Yes,No,No,Yes,No,Yes,No,Yes,Abnormal
+Presley,68,Female,Rural,No,HIV,No,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Abnormal
+Lark,34,Other,Suburban,Yes,Asthma,No,No,No,Yes,No,No,No,Yes,No,Normal
+Kyrie,46,Male,Suburban,Yes,Diabetes,Yes,No,No,No,Yes,No,Yes,Yes,No,Normal
+Indy,22,Male,Suburban,Yes,Diabetes,No,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Abnormal
+Nova,73,Male,Suburban,Yes,Hypertension,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Normal
+Teagan,47,Male,Suburban,Yes,Hypertension,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,Suspected TB
+Emery,38,Male,Urban,Yes,Asthma,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Suspected TB
+Indigo,61,Female,Rural,No,None,No,No,Yes,No,Yes,Yes,Yes,Yes,No,Normal
+Jamie,36,Other,Rural,Yes,None,Yes,No,No,Yes,Yes,No,No,Yes,No,Suspected TB
+Justice,56,Male,Urban,No,Hypertension,Yes,No,Yes,Yes,Yes,Yes,No,Yes,No,Abnormal
+Jules,25,Male,Rural,Yes,Asthma,No,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Suspected TB
+Ashton,38,Other,Suburban,Yes,Asthma,No,No,Yes,Yes,Yes,No,Yes,No,No,Abnormal
+August,65,Other,Urban,Yes,Hypertension,Yes,No,Yes,Yes,Yes,No,No,No,Yes,Abnormal
+Skyler,77,Other,Rural,No,None,No,Yes,Yes,No,Yes,No,No,Yes,No,Suspected TB
+Bailey,58,Female,Urban,No,Asthma,No,Yes,Yes,No,Yes,No,No,No,No,Normal
+Noah,60,Male,Suburban,Yes,Hypertension,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Yes,Abnormal
+Kyrie,58,Other,Urban,Yes,Diabetes,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Suspected TB
+Dana,21,Male,Rural,No,Asthma,Yes,Yes,No,No,No,No,Yes,Yes,Yes,Abnormal
+Zane,26,Male,Rural,No,Asthma,No,No,No,Yes,No,Yes,Yes,No,Yes,Normal
+Izzy,36,Male,Rural,No,HIV,Yes,No,No,No,Yes,No,Yes,Yes,Yes,Abnormal
+Brett,60,Female,Suburban,No,None,No,No,Yes,No,Yes,Yes,Yes,Yes,No,Abnormal
+Rory,41,Female,Suburban,Yes,None,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Suspected TB
+Jules,33,Other,Urban,No,None,Yes,Yes,Yes,Yes,No,Yes,No,No,Yes,Abnormal
+Oaklyn,70,Other,Suburban,Yes,Asthma,No,No,No,Yes,Yes,No,No,Yes,No,Abnormal
+Blair,64,Female,Suburban,No,Hypertension,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,Suspected TB
+Dominique,68,Male,Rural,Yes,HIV,No,No,No,Yes,No,No,No,Yes,No,Suspected TB
+Perry,69,Other,Rural,Yes,Diabetes,Yes,Yes,No,No,Yes,Yes,Yes,Yes,No,Normal
+Emerson,68,Male,Urban,Yes,Asthma,No,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Normal
+Elliot,78,Female,Urban,Yes,Diabetes,Yes,Yes,Yes,Yes,No,Yes,No,No,No,Suspected TB
+Cassidy,19,Other,Urban,No,HIV,No,Yes,Yes,No,No,Yes,No,No,Yes,Abnormal
+Dawson,56,Other,Urban,Yes,Diabetes,Yes,No,No,Yes,Yes,Yes,No,Yes,No,Abnormal
+True,53,Male,Rural,Yes,Hypertension,No,Yes,Yes,Yes,No,Yes,No,Yes,No,Suspected TB
+Kyrie,34,Other,Rural,No,Asthma,No,No,Yes,Yes,No,No,No,Yes,Yes,Abnormal
+Tristan,25,Other,Rural,Yes,Diabetes,Yes,Yes,No,Yes,No,No,No,Yes,No,Abnormal
+Nico,70,Female,Urban,No,HIV,No,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Abnormal
+Dawson,22,Male,Rural,Yes,Diabetes,Yes,No,Yes,No,Yes,No,No,Yes,No,Abnormal
+Hayden,44,Male,Suburban,Yes,Diabetes,No,Yes,Yes,No,Yes,No,No,Yes,Yes,Abnormal
+Wynn,54,Female,Urban,No,Asthma,No,Yes,Yes,Yes,No,No,Yes,No,Yes,Suspected TB
+Harlow,23,Other,Rural,No,Diabetes,Yes,Yes,No,Yes,No,Yes,No,Yes,No,Normal
+Keegan,53,Male,Rural,No,Asthma,No,Yes,No,Yes,No,No,No,No,No,Suspected TB
+Taylor,35,Other,Urban,Yes,Diabetes,No,Yes,Yes,No,No,No,Yes,Yes,Yes,Suspected TB
+Leslie,29,Female,Suburban,Yes,Hypertension,Yes,No,Yes,Yes,Yes,No,Yes,No,No,Abnormal
+Phoenix,37,Female,Suburban,No,Hypertension,Yes,No,Yes,No,No,Yes,Yes,Yes,Yes,Abnormal
+Skyler,26,Other,Rural,Yes,Asthma,No,Yes,No,Yes,No,Yes,No,No,Yes,Abnormal
+Nevada,18,Female,Urban,Yes,HIV,Yes,No,No,No,No,No,No,Yes,Yes,Normal
+Jesse,48,Male,Rural,Yes,Diabetes,Yes,No,Yes,No,Yes,No,No,Yes,Yes,Abnormal
+Lane,28,Male,Suburban,No,Asthma,No,Yes,No,Yes,Yes,No,No,No,No,Suspected TB
+Grey,67,Male,Suburban,No,Asthma,No,Yes,No,No,No,No,No,No,No,Abnormal
+Val,51,Other,Suburban,No,HIV,Yes,No,No,Yes,Yes,Yes,No,No,No,Normal
+Harley,67,Female,Rural,No,Diabetes,No,Yes,No,Yes,No,No,Yes,No,No,Abnormal
+Sage,26,Male,Urban,Yes,HIV,Yes,Yes,No,No,Yes,Yes,No,No,No,Abnormal
+Harlow,25,Male,Urban,No,Diabetes,Yes,No,No,Yes,Yes,No,Yes,Yes,Yes,Normal
+Taylor,76,Male,Rural,Yes,Diabetes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Abnormal
+Chase,24,Male,Urban,Yes,Asthma,No,Yes,No,Yes,Yes,Yes,No,Yes,No,Normal
+Everett,33,Other,Rural,Yes,Asthma,Yes,Yes,Yes,Yes,No,No,No,Yes,Yes,Abnormal
+Zane,76,Other,Rural,No,Diabetes,No,No,Yes,Yes,No,Yes,Yes,Yes,Yes,Suspected TB
+Phoenix,39,Male,Suburban,No,None,No,No,No,Yes,No,No,No,No,Yes,Suspected TB
+Toby,40,Male,Urban,Yes,Asthma,Yes,Yes,No,Yes,Yes,No,Yes,No,No,Normal
+Sam,27,Other,Urban,No,Asthma,No,No,No,No,Yes,Yes,Yes,Yes,No,Normal
+Cassidy,32,Other,Urban,Yes,Asthma,Yes,Yes,Yes,No,Yes,No,No,No,Yes,Suspected TB
+River,55,Other,Rural,No,Hypertension,Yes,Yes,Yes,No,No,No,No,Yes,Yes,Normal
+Cameron,23,Female,Suburban,No,Diabetes,Yes,No,Yes,No,Yes,No,No,No,No,Suspected TB
+Glenn,26,Male,Suburban,No,HIV,Yes,Yes,No,No,Yes,No,No,No,Yes,Suspected TB
+Sawyer,47,Other,Rural,No,Diabetes,Yes,No,Yes,No,Yes,No,No,Yes,Yes,Abnormal
+Shiloh,66,Male,Urban,No,HIV,Yes,Yes,Yes,No,No,Yes,No,Yes,Yes,Abnormal
+Cassidy,20,Female,Suburban,No,Asthma,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Abnormal
+Peyton,19,Female,Rural,Yes,HIV,Yes,Yes,Yes,No,Yes,No,Yes,Yes,No,Normal
+Sonny,50,Other,Suburban,No,None,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Normal
+Jordan,39,Female,Rural,No,Diabetes,No,Yes,Yes,Yes,Yes,No,No,No,No,Abnormal
+Val,26,Other,Urban,No,Hypertension,Yes,No,Yes,Yes,Yes,Yes,Yes,No,Yes,Normal
+Zion,65,Other,Suburban,No,Diabetes,No,No,Yes,No,Yes,No,Yes,No,No,Abnormal
+Joey,39,Other,Suburban,Yes,Asthma,No,No,No,No,No,Yes,No,No,Yes,Normal
+Justice,33,Male,Urban,No,None,Yes,No,No,No,No,No,Yes,Yes,Yes,Abnormal
+Jesse,54,Other,Urban,Yes,Asthma,Yes,No,No,Yes,No,No,Yes,No,No,Abnormal
+Nova,61,Female,Rural,Yes,Asthma,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Abnormal
+Perry,29,Male,Suburban,No,HIV,No,No,Yes,Yes,No,No,No,Yes,Yes,Abnormal
+Reagan,27,Female,Rural,Yes,Diabetes,No,No,No,Yes,No,No,No,No,No,Suspected TB
+Winter,49,Other,Rural,No,None,No,Yes,Yes,No,Yes,No,No,Yes,No,Normal
+London,64,Male,Urban,No,Hypertension,Yes,No,Yes,Yes,Yes,No,No,Yes,No,Abnormal
+Emerson,26,Female,Rural,No,Diabetes,No,No,Yes,No,Yes,No,Yes,Yes,No,Abnormal
+Jamie,29,Other,Suburban,No,None,No,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,Suspected TB
+Rory,45,Male,Urban,No,Asthma,No,Yes,No,No,No,Yes,No,Yes,No,Suspected TB
+Jaden,49,Female,Urban,No,None,No,No,Yes,No,Yes,Yes,No,Yes,Yes,Normal
+Jordan,39,Female,Urban,Yes,None,No,No,Yes,Yes,Yes,No,No,Yes,No,Normal
+Sawyer,43,Male,Urban,Yes,Hypertension,Yes,Yes,Yes,Yes,No,No,No,No,No,Suspected TB
+Jayden,62,Female,Suburban,Yes,None,Yes,Yes,Yes,Yes,No,No,Yes,No,Yes,Abnormal
+Justice,40,Male,Suburban,Yes,Diabetes,Yes,No,Yes,No,No,Yes,No,No,Yes,Suspected TB
+Toby,67,Male,Urban,No,Asthma,No,Yes,Yes,Yes,Yes,No,Yes,No,No,Normal
+Zephyr,60,Male,Urban,Yes,Diabetes,No,Yes,No,No,Yes,No,No,No,Yes,Normal
+Keegan,35,Female,Rural,Yes,Diabetes,No,No,Yes,No,No,No,Yes,No,Yes,Suspected TB
+Oaklyn,65,Female,Rural,No,None,Yes,No,Yes,No,No,Yes,Yes,Yes,Yes,Normal
+Mason,24,Female,Rural,No,Diabetes,Yes,No,Yes,No,No,No,Yes,No,No,Normal
+Logan,57,Female,Urban,No,Asthma,No,Yes,No,Yes,Yes,No,No,No,No,Normal
+Quinn,24,Male,Suburban,Yes,Asthma,No,No,No,Yes,No,Yes,No,No,Yes,Normal
+Blaze,19,Other,Suburban,No,HIV,No,Yes,Yes,No,No,Yes,Yes,Yes,No,Normal
+Drew,32,Male,Rural,Yes,Hypertension,No,No,No,Yes,No,Yes,Yes,No,No,Abnormal
+Hayden,33,Male,Suburban,Yes,None,No,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Normal
+Taylor,50,Other,Rural,Yes,Asthma,No,No,No,No,No,No,No,Yes,No,Suspected TB
+Spencer,44,Male,Suburban,No,Hypertension,No,Yes,No,No,Yes,No,Yes,No,Yes,Normal
+Ali,75,Other,Rural,No,None,No,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,Normal
+Tyler,32,Female,Rural,Yes,Hypertension,Yes,No,No,No,Yes,Yes,Yes,No,No,Abnormal
+Winter,41,Other,Urban,No,Hypertension,No,No,No,No,No,No,Yes,No,Yes,Suspected TB
+Kieran,44,Female,Suburban,No,None,Yes,Yes,Yes,No,No,Yes,No,No,No,Suspected TB
+Indy,55,Other,Suburban,Yes,Asthma,No,No,No,Yes,No,Yes,Yes,Yes,No,Normal
+Maddox,42,Male,Urban,No,Diabetes,Yes,No,Yes,No,Yes,Yes,Yes,Yes,Yes,Normal
+Lane,33,Female,Urban,Yes,None,Yes,Yes,Yes,No,Yes,No,No,No,Yes,Normal
+Sol,38,Other,Rural,No,Diabetes,No,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Normal
+Brett,53,Male,Urban,No,Hypertension,Yes,No,Yes,No,Yes,Yes,No,No,Yes,Suspected TB
+Dorian,51,Male,Urban,Yes,Asthma,Yes,No,No,Yes,No,Yes,Yes,Yes,Yes,Abnormal
+Kendall,25,Other,Urban,No,Diabetes,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,No,Suspected TB
+Wren,30,Other,Suburban,Yes,Hypertension,Yes,Yes,Yes,Yes,No,No,Yes,No,Yes,Abnormal
+Dana,22,Female,Suburban,No,HIV,Yes,No,No,Yes,No,No,Yes,No,Yes,Suspected TB
+Sterling,57,Other,Urban,Yes,Asthma,No,Yes,Yes,No,No,Yes,Yes,No,No,Suspected TB
+Teagan,43,Other,Suburban,No,Diabetes,Yes,No,No,No,No,No,Yes,Yes,No,Normal
+Phoenix,63,Other,Suburban,Yes,HIV,Yes,No,Yes,No,Yes,Yes,No,No,No,Normal
+Tennessee,56,Female,Urban,Yes,Hypertension,No,No,No,No,No,No,Yes,No,No,Suspected TB
+Eli,35,Male,Suburban,No,None,Yes,Yes,No,No,No,No,No,Yes,No,Abnormal
+Camden,66,Other,Urban,No,Hypertension,No,No,No,Yes,Yes,Yes,No,Yes,No,Suspected TB
+Finley,26,Other,Urban,Yes,Asthma,No,No,Yes,Yes,Yes,Yes,No,No,No,Abnormal
+Sam,77,Male,Suburban,Yes,Hypertension,Yes,Yes,No,No,Yes,Yes,Yes,No,No,Normal
+Teagan,64,Female,Suburban,No,None,Yes,No,Yes,No,No,Yes,No,Yes,Yes,Suspected TB
+Sterling,69,Female,Urban,Yes,Hypertension,No,No,Yes,No,Yes,Yes,Yes,Yes,No,Suspected TB
+Kelly,64,Male,Rural,Yes,Asthma,No,No,No,No,No,No,Yes,Yes,No,Abnormal
+Karter,29,Male,Suburban,Yes,Hypertension,Yes,No,Yes,Yes,No,No,No,Yes,Yes,Abnormal
+Tory,55,Other,Suburban,No,HIV,Yes,Yes,Yes,Yes,No,No,No,No,Yes,Abnormal
+Leighton,68,Female,Rural,No,Diabetes,No,No,Yes,No,Yes,Yes,No,Yes,No,Normal
+Leighton,41,Other,Suburban,Yes,None,No,No,Yes,Yes,No,Yes,Yes,Yes,No,Abnormal
+Cameron,55,Other,Urban,No,Diabetes,Yes,Yes,Yes,Yes,No,No,No,Yes,Yes,Abnormal
+Reagan,45,Other,Suburban,No,HIV,No,No,No,Yes,Yes,No,Yes,No,No,Abnormal
+Wynn,53,Other,Rural,Yes,Diabetes,Yes,Yes,No,No,Yes,Yes,Yes,No,Yes,Abnormal
+Tristan,70,Other,Urban,Yes,Diabetes,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Abnormal
+Rowan,44,Female,Suburban,Yes,None,Yes,No,Yes,Yes,Yes,No,Yes,No,Yes,Normal
+Easton,45,Female,Suburban,Yes,Hypertension,No,No,No,No,Yes,No,Yes,Yes,No,Suspected TB
+Spencer,37,Male,Rural,Yes,HIV,Yes,No,Yes,Yes,Yes,Yes,Yes,No,Yes,Abnormal
+Jean,59,Other,Urban,No,Asthma,Yes,Yes,No,No,Yes,Yes,Yes,Yes,No,Suspected TB
+Dominique,22,Female,Suburban,Yes,HIV,No,No,Yes,Yes,Yes,No,No,Yes,No,Normal
+Dominique,49,Female,Rural,No,None,Yes,No,Yes,Yes,No,No,Yes,Yes,No,Normal
+Linden,26,Other,Suburban,Yes,HIV,No,No,Yes,Yes,Yes,Yes,No,Yes,No,Abnormal
+Rory,48,Male,Urban,No,Diabetes,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Yes,Suspected TB
+Lark,25,Other,Urban,Yes,Diabetes,No,Yes,Yes,No,Yes,No,No,Yes,No,Abnormal
+Jordan,58,Female,Suburban,No,Hypertension,No,No,Yes,No,Yes,No,No,No,No,Suspected TB
+River,51,Male,Rural,No,Hypertension,No,No,Yes,No,No,Yes,No,No,Yes,Abnormal
+Morgan,49,Male,Urban,Yes,Diabetes,No,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Normal
+Hunter,22,Other,Rural,No,Diabetes,No,No,No,Yes,Yes,No,No,No,Yes,Normal
+Leighton,25,Male,Suburban,Yes,Asthma,Yes,No,No,Yes,Yes,Yes,No,Yes,Yes,Normal
+Kelly,28,Male,Suburban,No,Hypertension,Yes,Yes,No,Yes,No,No,No,No,Yes,Abnormal
+Kasey,42,Other,Rural,No,Diabetes,No,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Suspected TB
+Palmer,48,Female,Rural,Yes,HIV,Yes,No,Yes,Yes,Yes,No,No,Yes,No,Abnormal
+Jalen,33,Male,Rural,No,Diabetes,Yes,Yes,Yes,No,Yes,No,Yes,No,Yes,Suspected TB
+Luca,19,Female,Suburban,Yes,Hypertension,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Abnormal
+Cruz,48,Male,Suburban,No,None,No,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Suspected TB
+Riley,67,Other,Urban,No,Asthma,No,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Normal
+Parker,32,Female,Suburban,No,HIV,Yes,No,Yes,No,No,No,No,Yes,No,Abnormal
+Briar,21,Male,Rural,Yes,Hypertension,No,Yes,Yes,No,Yes,Yes,No,No,No,Normal
+Emerson,76,Other,Urban,No,Diabetes,Yes,No,Yes,No,Yes,No,No,No,Yes,Abnormal
+Jordan,44,Male,Suburban,No,HIV,No,No,Yes,No,Yes,Yes,No,No,No,Suspected TB
+Bailey,63,Other,Urban,Yes,Hypertension,No,No,No,No,No,No,No,Yes,No,Suspected TB
+Skylar,72,Other,Rural,No,Hypertension,Yes,Yes,No,No,Yes,Yes,Yes,No,Yes,Normal
+Valentine,52,Other,Rural,No,Asthma,No,No,Yes,Yes,No,Yes,Yes,Yes,Yes,Suspected TB
+Lark,54,Male,Rural,Yes,Hypertension,No,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Abnormal
+Finley,34,Female,Suburban,No,Asthma,Yes,No,Yes,Yes,Yes,No,No,No,No,Suspected TB
+Jordan,79,Other,Urban,Yes,Diabetes,No,No,Yes,No,Yes,Yes,No,Yes,No,Normal
+Logan,67,Female,Rural,No,HIV,No,Yes,No,Yes,Yes,No,Yes,No,Yes,Normal
+True,72,Other,Rural,No,Diabetes,Yes,No,Yes,No,Yes,No,No,Yes,Yes,Abnormal
+Ryan,27,Female,Rural,Yes,Asthma,No,Yes,No,No,No,No,No,No,Yes,Abnormal
+Casey,35,Other,Suburban,No,Asthma,No,Yes,Yes,Yes,Yes,No,No,Yes,No,Normal
+Gale,60,Other,Suburban,Yes,None,No,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Abnormal
+Jalen,75,Other,Suburban,Yes,Asthma,No,No,No,No,Yes,No,Yes,Yes,No,Suspected TB
+Kyle,20,Other,Suburban,No,None,Yes,No,No,No,No,No,No,Yes,No,Abnormal
+Noah,57,Other,Suburban,No,Hypertension,Yes,No,Yes,No,No,No,Yes,No,Yes,Abnormal
+Eden,55,Other,Rural,Yes,Hypertension,No,No,Yes,Yes,No,No,No,No,Yes,Abnormal
+Kieran,22,Female,Rural,Yes,HIV,No,No,No,No,Yes,Yes,No,No,Yes,Suspected TB
+Marley,24,Female,Rural,No,Asthma,No,No,No,No,Yes,No,No,No,Yes,Normal
+Glenn,54,Female,Rural,Yes,HIV,Yes,No,No,No,Yes,Yes,No,No,No,Normal
+River,48,Female,Urban,No,Diabetes,No,Yes,No,No,No,Yes,Yes,Yes,Yes,Suspected TB
+Austen,76,Male,Suburban,No,Hypertension,Yes,No,No,Yes,No,Yes,Yes,No,Yes,Suspected TB
+Riley,73,Female,Rural,Yes,Diabetes,Yes,No,Yes,Yes,Yes,No,No,Yes,Yes,Suspected TB
+Spencer,30,Other,Urban,No,Hypertension,Yes,No,No,No,No,No,No,Yes,No,Normal
+Noah,64,Male,Suburban,Yes,HIV,No,No,Yes,No,Yes,No,Yes,Yes,Yes,Abnormal
+Tyler,72,Other,Rural,No,Asthma,No,No,No,Yes,Yes,No,No,Yes,No,Normal
+Lennox,68,Male,Rural,Yes,Diabetes,No,No,Yes,No,Yes,No,Yes,Yes,Yes,Suspected TB
+Easton,29,Male,Suburban,Yes,Hypertension,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Suspected TB
+Linden,22,Other,Rural,Yes,Diabetes,No,No,No,No,Yes,No,Yes,No,Yes,Abnormal
+Reese,52,Other,Urban,No,Diabetes,No,No,No,Yes,Yes,Yes,Yes,Yes,No,Suspected TB
+Briar,40,Other,Rural,No,None,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Normal
+Sawyer,75,Other,Suburban,No,None,No,No,No,Yes,No,Yes,No,Yes,No,Abnormal
+Zaire,60,Male,Suburban,Yes,None,Yes,Yes,Yes,No,Yes,No,No,Yes,No,Abnormal
+Genesis,29,Female,Suburban,No,Hypertension,No,No,Yes,Yes,Yes,Yes,Yes,No,Yes,Normal
+Tegan,51,Other,Rural,No,Asthma,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Normal
+Emery,29,Male,Rural,No,HIV,Yes,No,Yes,Yes,No,No,No,No,No,Abnormal
+Wynn,74,Male,Urban,No,Diabetes,No,Yes,No,No,Yes,Yes,No,Yes,No,Normal
+Harlow,77,Female,Urban,No,Asthma,No,Yes,Yes,No,No,No,Yes,Yes,Yes,Suspected TB
+Morgan,24,Other,Urban,Yes,HIV,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Normal
+Taylor,74,Female,Suburban,Yes,None,Yes,No,No,No,No,No,No,No,No,Normal
+Ali,35,Female,Urban,No,HIV,No,Yes,No,No,Yes,No,Yes,Yes,Yes,Abnormal
+Emerson,22,Other,Suburban,Yes,HIV,Yes,No,No,Yes,Yes,Yes,Yes,No,No,Abnormal
+Arden,23,Other,Rural,Yes,Hypertension,No,Yes,No,No,Yes,Yes,No,No,No,Abnormal
+Sloan,27,Female,Suburban,Yes,Asthma,Yes,No,No,Yes,Yes,No,No,No,Yes,Abnormal
+Emerson,25,Female,Urban,Yes,HIV,No,No,Yes,No,Yes,Yes,Yes,Yes,No,Abnormal
+Toby,69,Male,Rural,No,HIV,No,No,No,No,Yes,Yes,No,No,Yes,Suspected TB
+Dana,41,Other,Suburban,No,Asthma,Yes,No,No,No,No,No,Yes,Yes,Yes,Normal
+Robin,65,Male,Urban,No,HIV,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Abnormal
+Joey,25,Male,Suburban,Yes,Asthma,No,No,Yes,No,No,Yes,Yes,No,No,Suspected TB
+Bailey,61,Female,Suburban,No,HIV,No,Yes,Yes,Yes,No,Yes,No,Yes,Yes,Normal
+London,71,Female,Suburban,No,HIV,No,Yes,No,Yes,No,Yes,Yes,No,Yes,Abnormal
+Kyrie,31,Other,Suburban,Yes,Asthma,No,No,No,Yes,Yes,Yes,No,No,Yes,Normal
+Reese,35,Female,Suburban,No,Asthma,No,Yes,Yes,No,No,No,Yes,No,No,Normal
+Lennox,18,Other,Rural,No,Asthma,Yes,No,No,No,No,No,No,No,Yes,Suspected TB
+Zion,18,Female,Rural,Yes,None,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Abnormal
+Bailey,31,Other,Suburban,No,None,No,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Normal
+Tristan,58,Female,Suburban,No,HIV,Yes,Yes,No,No,No,Yes,No,No,Yes,Abnormal
+Camden,66,Male,Urban,No,HIV,No,No,Yes,Yes,Yes,No,No,Yes,Yes,Abnormal
+Morgan,27,Female,Rural,No,Diabetes,No,No,No,No,Yes,No,Yes,No,No,Normal
+Tyler,36,Other,Suburban,No,None,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Normal
+Tory,25,Other,Urban,No,Diabetes,Yes,No,No,No,No,No,Yes,No,Yes,Suspected TB
+Nevada,75,Female,Urban,Yes,Asthma,No,Yes,No,No,Yes,No,No,Yes,Yes,Suspected TB
+Monroe,69,Female,Suburban,No,Hypertension,No,Yes,Yes,Yes,No,No,No,Yes,Yes,Normal
+Winter,42,Male,Rural,Yes,HIV,Yes,Yes,Yes,No,Yes,No,Yes,No,Yes,Suspected TB
+Ali,37,Female,Rural,Yes,None,No,No,No,No,Yes,No,No,No,Yes,Normal
+Dale,42,Other,Urban,Yes,None,No,No,Yes,Yes,Yes,Yes,No,Yes,No,Abnormal
+Parker,39,Male,Rural,No,Hypertension,No,Yes,Yes,No,No,Yes,Yes,No,No,Normal
+Teagan,52,Other,Suburban,Yes,Hypertension,No,Yes,No,No,Yes,Yes,No,No,Yes,Suspected TB
+Jesse,40,Male,Suburban,No,Diabetes,No,No,No,Yes,Yes,Yes,Yes,No,No,Abnormal
+London,37,Male,Suburban,Yes,HIV,Yes,Yes,Yes,No,No,No,Yes,Yes,No,Abnormal
+Lennox,18,Male,Rural,Yes,None,Yes,Yes,No,Yes,No,No,No,No,Yes,Normal
+Jay,63,Male,Suburban,Yes,Diabetes,No,No,No,Yes,No,Yes,Yes,Yes,No,Suspected TB
+Wynn,26,Other,Suburban,Yes,Diabetes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Suspected TB
+Brooklyn,50,Other,Suburban,No,Asthma,Yes,No,Yes,No,Yes,Yes,No,No,No,Suspected TB
+Winter,76,Male,Urban,Yes,Hypertension,No,Yes,Yes,Yes,No,Yes,No,Yes,No,Abnormal
+Winter,66,Female,Urban,Yes,Asthma,No,Yes,No,No,Yes,Yes,No,No,Yes,Normal
+Parker,59,Female,Rural,No,None,No,Yes,No,Yes,Yes,Yes,Yes,No,No,Normal
+Lennox,44,Female,Urban,Yes,Hypertension,Yes,Yes,Yes,No,No,Yes,No,Yes,Yes,Suspected TB
+Jaden,41,Other,Suburban,No,HIV,No,Yes,No,No,Yes,Yes,Yes,No,No,Abnormal
+Milan,40,Other,Rural,No,HIV,Yes,Yes,No,No,No,Yes,Yes,No,No,Abnormal
+Tegan,23,Other,Suburban,Yes,Diabetes,Yes,Yes,Yes,No,No,Yes,No,No,No,Suspected TB
+Hunter,69,Female,Rural,Yes,HIV,No,Yes,Yes,No,Yes,No,No,No,Yes,Abnormal
+Zephyr,50,Female,Suburban,Yes,HIV,No,No,No,No,Yes,No,Yes,Yes,Yes,Abnormal
+Valentine,31,Female,Suburban,No,HIV,No,No,No,Yes,Yes,Yes,No,No,Yes,Suspected TB
+Eden,26,Male,Urban,No,Hypertension,No,Yes,No,No,Yes,No,Yes,No,No,Abnormal
+Easton,78,Other,Suburban,Yes,Asthma,No,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Abnormal
+Grey,43,Male,Rural,No,Diabetes,No,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Abnormal
+Remington,48,Female,Suburban,Yes,Hypertension,No,Yes,No,No,Yes,No,No,Yes,Yes,Suspected TB
+Zion,53,Male,Rural,No,None,No,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Abnormal
+Nova,63,Female,Suburban,No,Hypertension,No,No,No,No,Yes,Yes,Yes,Yes,Yes,Abnormal
+Oaklyn,24,Other,Rural,No,Hypertension,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Normal
+Reese,38,Male,Urban,Yes,HIV,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Suspected TB
+Dawson,22,Other,Rural,No,Diabetes,Yes,No,No,Yes,No,No,Yes,Yes,Yes,Suspected TB
+Everett,54,Male,Rural,Yes,Diabetes,Yes,No,Yes,Yes,No,No,Yes,No,No,Normal
+Sage,78,Male,Suburban,No,None,Yes,Yes,No,Yes,No,No,No,No,No,Normal
+Karter,46,Other,Urban,No,Diabetes,Yes,No,Yes,No,Yes,No,Yes,No,No,Normal
+Blaze,28,Other,Rural,Yes,Hypertension,No,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Normal
+Darian,61,Other,Suburban,Yes,HIV,Yes,No,No,Yes,No,No,No,No,Yes,Abnormal
+Eden,21,Other,Urban,Yes,Hypertension,No,Yes,Yes,No,Yes,No,No,Yes,No,Suspected TB
+Sloan,52,Other,Suburban,No,Hypertension,No,No,Yes,Yes,Yes,No,No,Yes,Yes,Abnormal
+Taylor,49,Female,Rural,Yes,Diabetes,No,Yes,No,No,No,Yes,No,Yes,Yes,Normal
+Toby,35,Female,Urban,No,Asthma,No,Yes,No,No,No,No,No,No,Yes,Suspected TB
+Valentine,74,Male,Urban,No,None,No,No,Yes,No,Yes,No,No,Yes,Yes,Suspected TB
+West,30,Other,Urban,No,Asthma,No,Yes,Yes,Yes,No,Yes,No,No,No,Abnormal
+Camden,39,Other,Urban,No,Asthma,No,Yes,Yes,Yes,No,Yes,No,Yes,No,Abnormal
+Easton,30,Female,Rural,Yes,None,Yes,No,No,No,Yes,No,No,Yes,Yes,Abnormal
+Genesis,32,Other,Urban,No,Asthma,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Suspected TB
+Daryl,74,Female,Rural,No,Asthma,Yes,No,Yes,No,Yes,No,No,Yes,Yes,Suspected TB
+Vesper,39,Other,Rural,Yes,Asthma,No,Yes,No,Yes,Yes,No,Yes,No,No,Suspected TB
+Wynn,20,Female,Suburban,Yes,HIV,No,No,No,Yes,No,No,Yes,Yes,No,Normal
+Eli,25,Male,Urban,No,None,No,No,No,Yes,Yes,No,Yes,Yes,No,Suspected TB
+Logan,49,Female,Rural,Yes,Diabetes,Yes,Yes,No,No,Yes,No,Yes,Yes,No,Suspected TB
+Sydney,68,Other,Suburban,No,HIV,No,No,No,Yes,No,Yes,No,Yes,No,Normal
+Toby,75,Other,Suburban,Yes,None,Yes,No,Yes,No,No,Yes,No,Yes,Yes,Normal
+Ellis,40,Female,Suburban,No,HIV,Yes,No,Yes,No,Yes,No,Yes,No,Yes,Abnormal
+Tory,71,Male,Suburban,No,HIV,Yes,Yes,No,No,Yes,No,Yes,Yes,No,Normal
+Camden,32,Female,Suburban,Yes,None,Yes,No,No,No,No,No,Yes,No,Yes,Normal
+Indy,47,Male,Rural,No,None,No,No,Yes,Yes,No,Yes,No,Yes,No,Abnormal
+Ryan,64,Other,Urban,No,Asthma,Yes,Yes,No,Yes,No,No,No,Yes,Yes,Suspected TB
+Rory,39,Female,Urban,No,HIV,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Yes,Suspected TB
+Palmer,57,Male,Suburban,No,Diabetes,Yes,No,Yes,Yes,No,Yes,Yes,No,Yes,Normal
+Marlow,73,Female,Rural,Yes,Hypertension,No,No,Yes,No,Yes,No,No,No,Yes,Abnormal
+Perry,74,Other,Urban,Yes,Asthma,No,No,Yes,Yes,No,Yes,No,No,No,Normal
+Glenn,31,Other,Rural,No,Hypertension,No,Yes,Yes,Yes,Yes,No,No,Yes,No,Abnormal
+Kendall,30,Other,Suburban,Yes,HIV,Yes,No,Yes,Yes,No,Yes,Yes,No,No,Suspected TB
+Dale,46,Female,Suburban,Yes,Diabetes,No,No,No,No,No,Yes,No,No,Yes,Abnormal
+Oakley,28,Male,Suburban,Yes,Diabetes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Suspected TB
+Blair,57,Female,Urban,Yes,Hypertension,Yes,Yes,No,No,No,Yes,No,No,No,Abnormal
+Denver,76,Other,Rural,No,Asthma,No,No,No,Yes,Yes,No,No,No,Yes,Normal
+Emery,53,Other,Rural,Yes,HIV,No,Yes,No,No,No,Yes,No,No,Yes,Suspected TB
+Peyton,31,Other,Urban,No,Hypertension,No,No,No,No,No,No,No,Yes,Yes,Suspected TB
+Kendall,47,Female,Urban,Yes,Diabetes,Yes,No,Yes,No,No,Yes,No,No,No,Normal
+West,62,Other,Urban,Yes,HIV,Yes,No,Yes,No,No,Yes,Yes,No,Yes,Normal
+London,76,Other,Rural,Yes,Diabetes,Yes,No,No,Yes,Yes,Yes,No,Yes,No,Normal
+Drew,26,Male,Urban,Yes,HIV,No,Yes,No,No,Yes,No,No,No,Yes,Abnormal
+Jean,34,Other,Urban,No,Asthma,Yes,No,Yes,Yes,No,Yes,No,Yes,Yes,Suspected TB
+Presley,55,Male,Rural,No,Diabetes,Yes,No,Yes,Yes,No,No,Yes,No,No,Normal
+Dana,33,Female,Rural,Yes,Hypertension,Yes,Yes,Yes,No,No,No,Yes,No,Yes,Abnormal
+Phoenix,35,Female,Rural,No,Asthma,No,No,Yes,No,Yes,Yes,No,Yes,No,Suspected TB
+Dale,21,Male,Rural,Yes,Asthma,No,No,Yes,Yes,Yes,Yes,No,Yes,No,Normal
+Marley,60,Other,Rural,Yes,None,Yes,Yes,No,No,Yes,No,No,No,No,Normal
+Eden,30,Male,Suburban,Yes,None,No,Yes,No,No,Yes,No,No,Yes,No,Suspected TB
+Zaire,42,Other,Urban,No,Diabetes,No,No,Yes,No,No,No,Yes,Yes,No,Normal
+Oakley,64,Female,Urban,Yes,Hypertension,Yes,No,Yes,No,No,Yes,Yes,Yes,Yes,Suspected TB
+Presley,62,Male,Suburban,No,HIV,Yes,Yes,No,Yes,No,No,No,No,Yes,Normal
+Dawson,22,Female,Rural,No,None,No,Yes,No,Yes,No,Yes,Yes,No,No,Suspected TB
+Tyler,28,Male,Urban,No,HIV,Yes,Yes,No,Yes,No,Yes,Yes,No,No,Normal
+Gale,72,Female,Suburban,Yes,Asthma,No,Yes,Yes,Yes,No,No,No,No,Yes,Normal
+Phoenix,78,Female,Urban,Yes,HIV,No,No,No,Yes,No,Yes,Yes,Yes,Yes,Suspected TB
+Aubrey,56,Other,Urban,No,Asthma,No,No,No,Yes,Yes,No,Yes,Yes,Yes,Normal
+Marlow,57,Male,Urban,Yes,Diabetes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Suspected TB
+Sydney,41,Male,Urban,No,Hypertension,No,No,No,No,No,Yes,Yes,Yes,Yes,Normal
+Jordan,68,Male,Rural,No,None,Yes,Yes,No,No,No,No,No,Yes,Yes,Abnormal
+Kai,79,Male,Suburban,No,None,No,No,Yes,No,Yes,No,Yes,No,No,Normal
+Kit,36,Male,Suburban,No,Diabetes,Yes,Yes,Yes,No,Yes,No,Yes,Yes,No,Normal
+Devon,24,Male,Rural,Yes,Asthma,No,Yes,Yes,No,Yes,No,Yes,Yes,Yes,Abnormal
+Sawyer,45,Other,Suburban,No,Diabetes,Yes,No,No,No,Yes,No,Yes,Yes,No,Abnormal
+Perry,24,Female,Urban,Yes,Diabetes,No,No,Yes,Yes,Yes,No,Yes,No,No,Abnormal
+Mason,64,Other,Urban,Yes,Asthma,Yes,No,No,No,No,Yes,No,Yes,No,Abnormal
+Sawyer,73,Female,Urban,No,None,Yes,Yes,No,No,No,Yes,No,Yes,No,Abnormal
+Wynn,60,Female,Suburban,No,None,No,No,Yes,No,Yes,No,No,No,Yes,Normal
+True,47,Other,Urban,Yes,None,No,No,No,No,No,Yes,No,No,No,Suspected TB
+Rylan,50,Female,Urban,No,None,No,No,Yes,No,No,Yes,No,Yes,No,Abnormal
+Harlow,23,Female,Rural,Yes,None,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Yes,Normal
+Adrian,77,Male,Rural,Yes,None,Yes,Yes,Yes,No,Yes,No,Yes,Yes,No,Abnormal
+Everett,72,Male,Urban,Yes,Diabetes,Yes,No,No,Yes,No,Yes,Yes,No,Yes,Normal
+Easton,21,Female,Rural,No,Hypertension,No,Yes,No,No,No,Yes,Yes,No,No,Suspected TB
+Winter,41,Female,Rural,No,HIV,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Normal
+Austen,23,Male,Urban,No,Diabetes,Yes,No,Yes,Yes,No,No,Yes,No,No,Suspected TB
+Presley,23,Female,Suburban,No,Asthma,No,Yes,No,No,No,Yes,Yes,No,No,Abnormal
+Spencer,42,Female,Urban,No,Hypertension,No,Yes,No,Yes,Yes,Yes,No,Yes,No,Abnormal
+Avery,77,Male,Rural,No,Diabetes,No,No,No,No,Yes,No,Yes,Yes,Yes,Abnormal
+Riley,46,Female,Urban,Yes,Diabetes,Yes,No,Yes,No,Yes,No,No,Yes,No,Abnormal
+Riley,40,Male,Suburban,Yes,HIV,Yes,No,No,No,Yes,Yes,No,Yes,Yes,Normal
+Quinn,46,Male,Urban,No,HIV,No,No,Yes,Yes,No,No,Yes,Yes,No,Normal
+Leighton,78,Other,Rural,No,Asthma,No,Yes,No,No,Yes,No,No,No,No,Suspected TB
+Alex,55,Female,Urban,No,Diabetes,Yes,No,No,No,No,No,Yes,No,No,Suspected TB
+Sloan,42,Other,Urban,No,HIV,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Normal
+Vesper,76,Female,Urban,Yes,None,No,Yes,No,Yes,No,No,No,No,No,Normal
+Indigo,50,Female,Suburban,No,Asthma,No,No,Yes,Yes,Yes,No,Yes,Yes,No,Normal
+Nova,39,Other,Urban,No,Asthma,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Normal
+Quincy,35,Male,Rural,Yes,Asthma,No,No,No,Yes,Yes,No,Yes,Yes,No,Abnormal
+Leighton,19,Female,Urban,Yes,Asthma,Yes,No,Yes,No,Yes,No,Yes,Yes,No,Abnormal
+Kasey,25,Male,Suburban,Yes,Diabetes,Yes,Yes,No,Yes,Yes,Yes,No,No,No,Suspected TB
+Aubrey,56,Other,Rural,Yes,None,No,No,Yes,Yes,Yes,No,Yes,Yes,Yes,Abnormal
+West,42,Other,Urban,Yes,Diabetes,No,Yes,Yes,Yes,Yes,No,Yes,No,No,Suspected TB
+Emerson,78,Female,Suburban,No,HIV,Yes,No,Yes,No,Yes,Yes,No,No,No,Abnormal
+Shiloh,58,Other,Suburban,No,Asthma,Yes,No,Yes,No,Yes,No,No,Yes,Yes,Normal
+Ellis,56,Male,Rural,Yes,None,No,Yes,Yes,Yes,No,No,No,Yes,No,Abnormal
+Blair,67,Male,Urban,Yes,Diabetes,No,Yes,No,No,No,No,Yes,No,No,Abnormal
+Sterling,67,Male,Rural,No,HIV,No,Yes,No,No,Yes,Yes,Yes,No,No,Normal
+Hunter,36,Other,Urban,Yes,Diabetes,No,No,Yes,Yes,Yes,No,Yes,Yes,Yes,Normal
+Bailey,34,Male,Urban,No,HIV,Yes,Yes,No,No,No,Yes,Yes,No,Yes,Abnormal
+Peyton,59,Other,Suburban,No,Hypertension,No,No,No,No,No,Yes,Yes,Yes,Yes,Suspected TB
+Linden,43,Female,Rural,Yes,Asthma,No,Yes,Yes,Yes,Yes,Yes,No,No,No,Normal
+Kaiya,66,Female,Suburban,No,Hypertension,No,Yes,No,No,No,Yes,Yes,Yes,Yes,Suspected TB
+Arden,54,Female,Rural,Yes,None,Yes,Yes,Yes,No,Yes,No,Yes,No,Yes,Suspected TB
+Indy,42,Male,Urban,No,Hypertension,No,No,Yes,Yes,Yes,Yes,No,Yes,Yes,Normal
+Indy,64,Male,Urban,Yes,Asthma,No,No,No,Yes,No,Yes,No,No,No,Abnormal
+Zephyr,62,Other,Urban,Yes,HIV,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,Suspected TB
+Eden,31,Other,Urban,No,None,No,No,No,Yes,No,Yes,No,No,No,Abnormal
+Kieran,54,Other,Urban,No,Asthma,Yes,No,No,Yes,Yes,No,Yes,Yes,No,Suspected TB
+Dale,47,Male,Suburban,No,Diabetes,Yes,No,No,No,Yes,No,Yes,No,Yes,Suspected TB
+Kendall,60,Female,Urban,No,Asthma,No,No,Yes,No,Yes,No,No,Yes,Yes,Suspected TB
+River,70,Male,Urban,No,Asthma,No,No,No,No,No,No,No,No,Yes,Abnormal
+Kaiya,35,Other,Suburban,Yes,Hypertension,Yes,No,Yes,Yes,Yes,Yes,Yes,No,No,Suspected TB
+Phoenix,48,Male,Suburban,Yes,Asthma,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,Abnormal
+Dallas,48,Other,Suburban,No,HIV,Yes,No,No,Yes,No,No,No,Yes,Yes,Normal
+Grey,30,Other,Urban,No,Asthma,Yes,Yes,Yes,Yes,No,Yes,No,No,No,Suspected TB
+Kai,79,Male,Suburban,Yes,Asthma,Yes,No,No,Yes,Yes,No,No,No,Yes,Suspected TB
+Izzy,57,Female,Rural,No,Hypertension,Yes,No,Yes,No,Yes,No,Yes,Yes,Yes,Normal
+Harley,78,Other,Urban,No,HIV,Yes,Yes,Yes,Yes,No,No,Yes,No,Yes,Suspected TB
+Blaze,36,Female,Rural,No,Asthma,Yes,No,Yes,Yes,No,Yes,Yes,No,Yes,Normal
+Zola,38,Male,Urban,No,Hypertension,No,Yes,No,Yes,No,Yes,No,No,No,Normal
+Palmer,30,Female,Urban,No,Asthma,Yes,No,No,No,No,Yes,No,Yes,No,Abnormal
+London,50,Female,Suburban,Yes,None,No,No,Yes,Yes,No,Yes,No,No,Yes,Normal
+Toni,24,Female,Rural,No,Hypertension,No,Yes,Yes,No,No,No,No,No,No,Abnormal
+Sage,69,Male,Suburban,Yes,Hypertension,No,No,No,Yes,No,Yes,Yes,No,Yes,Normal
+Camden,44,Female,Rural,Yes,None,Yes,No,No,No,No,Yes,No,Yes,Yes,Abnormal
+True,37,Female,Suburban,Yes,Diabetes,Yes,No,Yes,Yes,No,No,No,No,No,Normal
+Drew,59,Other,Rural,Yes,Diabetes,Yes,No,Yes,Yes,No,Yes,Yes,Yes,Yes,Normal
+Zephyr,63,Female,Suburban,No,HIV,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Normal
+Oaklyn,37,Other,Rural,Yes,Asthma,No,Yes,No,No,No,No,No,Yes,No,Suspected TB
+Sky,67,Female,Urban,No,Hypertension,No,No,Yes,No,Yes,No,Yes,Yes,No,Abnormal
+Luca,76,Female,Rural,Yes,Diabetes,No,Yes,Yes,Yes,No,Yes,No,No,No,Suspected TB
+Dakari,26,Female,Suburban,Yes,Asthma,No,No,No,No,No,Yes,Yes,Yes,Yes,Normal
+Tatum,70,Male,Urban,No,Hypertension,No,Yes,Yes,No,Yes,Yes,No,No,No,Abnormal
+Kasey,20,Female,Urban,Yes,HIV,Yes,Yes,No,Yes,No,Yes,No,Yes,Yes,Suspected TB
+Jordan,29,Other,Suburban,No,HIV,No,No,No,Yes,Yes,Yes,Yes,No,No,Suspected TB
+Wynn,39,Female,Suburban,Yes,None,No,No,Yes,Yes,No,Yes,No,No,Yes,Suspected TB
+Ellis,29,Male,Suburban,No,Asthma,Yes,No,Yes,No,Yes,No,No,Yes,No,Suspected TB
+Zola,21,Female,Rural,No,Asthma,Yes,No,Yes,Yes,Yes,No,No,Yes,No,Normal
+Logan,70,Other,Rural,Yes,Asthma,No,Yes,Yes,No,Yes,No,Yes,Yes,Yes,Normal
+Milan,25,Female,Suburban,No,Diabetes,Yes,No,Yes,Yes,No,Yes,Yes,Yes,Yes,Suspected TB
+Kaiya,46,Other,Urban,No,HIV,No,Yes,Yes,No,Yes,Yes,No,No,Yes,Suspected TB
+Cameron,44,Male,Urban,Yes,Hypertension,Yes,No,No,Yes,Yes,No,Yes,No,Yes,Normal
+Karter,20,Male,Rural,Yes,None,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Suspected TB
+Taylor,33,Other,Suburban,Yes,Hypertension,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Suspected TB
+Rory,77,Male,Suburban,No,Asthma,No,Yes,No,Yes,Yes,Yes,No,No,No,Abnormal
+Adrian,75,Other,Rural,No,Diabetes,No,Yes,No,Yes,Yes,No,Yes,No,No,Suspected TB
+Morgan,46,Male,Urban,Yes,Hypertension,Yes,Yes,No,Yes,Yes,No,No,Yes,Yes,Suspected TB
+Chris,27,Other,Rural,Yes,Hypertension,No,No,No,No,Yes,No,No,Yes,Yes,Suspected TB
+Luca,66,Male,Rural,Yes,Hypertension,Yes,No,Yes,No,Yes,Yes,No,Yes,No,Abnormal
+Milan,77,Other,Urban,No,None,Yes,No,Yes,Yes,Yes,No,Yes,No,No,Normal
+Tate,58,Other,Suburban,Yes,Diabetes,No,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Suspected TB
+Shiloh,28,Female,Rural,Yes,Diabetes,Yes,No,Yes,No,Yes,No,Yes,No,Yes,Suspected TB
+Rylan,52,Female,Rural,No,Asthma,Yes,Yes,No,No,Yes,No,No,Yes,Yes,Normal
+Nova,37,Male,Rural,Yes,None,No,No,No,No,Yes,Yes,Yes,No,Yes,Normal
+Dale,38,Other,Urban,No,HIV,No,No,No,No,No,Yes,Yes,No,Yes,Normal
+Tyler,54,Female,Rural,No,HIV,Yes,No,Yes,Yes,Yes,No,No,Yes,No,Abnormal
+Genesis,37,Other,Urban,Yes,Asthma,No,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal
+Tyler,45,Other,Suburban,No,None,No,Yes,No,Yes,No,Yes,Yes,Yes,Yes,Suspected TB
+Izzy,74,Male,Urban,Yes,None,Yes,No,Yes,Yes,No,Yes,No,Yes,No,Suspected TB
+Indy,78,Male,Suburban,Yes,None,No,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Abnormal
+River,31,Female,Suburban,No,Diabetes,Yes,No,Yes,Yes,No,Yes,No,Yes,Yes,Abnormal
+Ashton,48,Male,Urban,No,Diabetes,No,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Normal
+Skyler,56,Male,Urban,No,HIV,No,Yes,No,No,Yes,Yes,No,No,No,Normal
+True,45,Other,Suburban,Yes,Hypertension,No,Yes,No,Yes,Yes,Yes,Yes,No,No,Suspected TB
+Jordan,57,Male,Rural,Yes,Hypertension,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Abnormal
+Milan,49,Female,Rural,Yes,Hypertension,No,Yes,No,Yes,No,No,No,No,Yes,Normal
+Emerson,78,Female,Urban,No,None,Yes,No,Yes,Yes,Yes,No,Yes,No,Yes,Abnormal
+Phoenix,21,Other,Rural,No,Diabetes,No,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Normal
+Keegan,23,Male,Suburban,Yes,None,No,No,Yes,No,No,No,Yes,Yes,Yes,Normal
+Dana,26,Other,Suburban,Yes,None,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,Normal
+Kennedy,48,Female,Urban,Yes,Hypertension,No,No,No,Yes,Yes,No,Yes,Yes,Yes,Suspected TB
+August,37,Other,Rural,Yes,Diabetes,Yes,Yes,No,No,No,No,Yes,Yes,Yes,Normal
+Ali,68,Male,Rural,Yes,Asthma,Yes,No,Yes,No,No,Yes,No,No,No,Abnormal
+Remington,55,Male,Suburban,No,Hypertension,Yes,No,Yes,Yes,No,No,Yes,Yes,Yes,Suspected TB
+Jules,52,Male,Urban,Yes,Diabetes,Yes,Yes,No,Yes,No,No,Yes,Yes,No,Normal
+Gale,67,Male,Suburban,Yes,None,Yes,No,Yes,Yes,No,No,Yes,No,Yes,Abnormal
+August,50,Female,Suburban,Yes,Diabetes,Yes,Yes,No,No,Yes,No,Yes,No,Yes,Normal
+Kasey,43,Male,Suburban,No,Asthma,No,Yes,No,Yes,Yes,No,Yes,No,No,Normal
+Emerson,53,Other,Urban,Yes,HIV,Yes,No,No,Yes,No,No,No,No,Yes,Normal
+Jay,54,Other,Rural,Yes,Diabetes,No,Yes,No,No,No,No,Yes,No,Yes,Abnormal
+Jean,56,Male,Suburban,Yes,Asthma,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Normal
+Casey,47,Male,Rural,No,Hypertension,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,Abnormal
+Micah,72,Male,Rural,No,HIV,Yes,Yes,No,Yes,No,Yes,No,No,Yes,Suspected TB
+Grayson,71,Other,Suburban,No,None,No,No,No,No,Yes,Yes,Yes,No,Yes,Suspected TB
+Hollis,38,Female,Rural,Yes,HIV,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,Abnormal
+Adrian,47,Other,Suburban,No,HIV,No,No,No,Yes,Yes,No,Yes,Yes,No,Abnormal
+Camden,32,Male,Urban,Yes,Hypertension,Yes,No,No,No,Yes,Yes,Yes,Yes,Yes,Normal
+Lane,65,Other,Urban,Yes,Hypertension,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Normal
+Lennox,56,Other,Rural,Yes,Asthma,Yes,No,No,Yes,No,Yes,No,No,No,Normal
+Monroe,39,Female,Urban,Yes,Diabetes,Yes,No,Yes,No,Yes,No,No,No,Yes,Abnormal
+Blair,42,Female,Urban,No,Diabetes,Yes,No,No,No,Yes,No,Yes,No,No,Suspected TB
+Aubrey,72,Male,Suburban,Yes,None,No,No,No,No,No,No,Yes,No,No,Normal
+Zola,32,Other,Suburban,No,Asthma,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Abnormal
+Brooklyn,54,Male,Urban,No,Diabetes,No,No,No,Yes,No,Yes,Yes,No,Yes,Normal
+Everett,53,Female,Rural,No,HIV,No,No,Yes,Yes,No,No,Yes,Yes,Yes,Suspected TB
+Zane,39,Male,Urban,Yes,None,No,No,No,No,No,No,Yes,No,No,Abnormal
+London,67,Other,Urban,Yes,None,No,No,No,Yes,Yes,No,Yes,Yes,No,Normal
+Dale,41,Female,Urban,No,None,Yes,Yes,No,Yes,No,No,No,No,Yes,Suspected TB
+Jules,45,Female,Suburban,No,Diabetes,No,No,Yes,No,Yes,Yes,No,Yes,Yes,Normal
+Daryl,44,Female,Suburban,No,HIV,Yes,Yes,No,No,Yes,No,Yes,No,No,Normal
+Emerson,26,Male,Rural,Yes,HIV,No,No,Yes,Yes,Yes,No,Yes,Yes,No,Normal
+Genesis,40,Other,Suburban,Yes,Asthma,Yes,No,Yes,Yes,No,No,Yes,Yes,Yes,Normal
+Chase,30,Male,Suburban,Yes,None,Yes,Yes,No,No,Yes,Yes,Yes,No,Yes,Suspected TB
+Alex,51,Male,Urban,Yes,Hypertension,Yes,Yes,Yes,No,No,No,Yes,No,No,Abnormal
+True,71,Other,Suburban,Yes,None,Yes,No,No,Yes,No,No,Yes,No,Yes,Abnormal
+Kennedy,23,Female,Urban,No,None,Yes,Yes,Yes,Yes,No,Yes,No,Yes,No,Abnormal
+Sol,36,Other,Suburban,No,Diabetes,No,Yes,No,No,Yes,Yes,Yes,Yes,No,Abnormal
+Dakari,49,Female,Urban,No,Hypertension,No,No,Yes,No,No,No,Yes,No,No,Suspected TB
+Toby,64,Other,Urban,No,HIV,No,Yes,No,No,Yes,Yes,Yes,No,Yes,Abnormal
+Cruz,54,Other,Suburban,No,Asthma,Yes,Yes,Yes,No,Yes,Yes,No,No,Yes,Normal
+Jordan,72,Female,Rural,Yes,Diabetes,No,Yes,Yes,Yes,No,Yes,No,No,Yes,Abnormal
+Shawn,53,Male,Rural,Yes,HIV,No,Yes,No,Yes,Yes,No,Yes,Yes,No,Normal
+Avery,70,Male,Rural,Yes,Hypertension,Yes,No,No,No,No,Yes,No,No,No,Normal
+Chase,64,Other,Suburban,Yes,Asthma,Yes,Yes,Yes,No,No,Yes,No,Yes,No,Normal
+Indy,56,Male,Suburban,Yes,Hypertension,No,No,Yes,No,Yes,No,No,Yes,No,Abnormal
+Aubrey,44,Male,Urban,Yes,Hypertension,Yes,No,No,Yes,Yes,Yes,No,Yes,No,Abnormal
+Valentine,45,Other,Urban,Yes,Asthma,No,Yes,Yes,No,Yes,Yes,No,Yes,No,Normal
+Kendall,24,Other,Urban,No,HIV,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Abnormal
+Ellis,73,Other,Urban,Yes,None,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Suspected TB
+Phoenix,63,Male,Rural,Yes,Asthma,Yes,No,Yes,No,No,Yes,No,No,Yes,Abnormal
+Remy,37,Female,Suburban,No,None,No,No,Yes,Yes,No,Yes,No,Yes,No,Abnormal
+Keegan,32,Male,Rural,No,None,No,No,Yes,Yes,Yes,Yes,No,Yes,No,Abnormal
+Brooklyn,46,Other,Suburban,No,HIV,No,No,Yes,No,No,Yes,No,No,No,Suspected TB
+Emery,20,Other,Urban,No,Asthma,Yes,No,No,No,No,Yes,No,No,No,Suspected TB
+Kennedy,31,Female,Rural,Yes,HIV,No,No,No,Yes,No,No,No,Yes,Yes,Normal
+Marlow,41,Female,Urban,Yes,HIV,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Normal
+Logan,29,Female,Urban,Yes,None,Yes,Yes,Yes,Yes,No,No,No,No,Yes,Abnormal
+Lane,63,Other,Suburban,No,Asthma,No,Yes,No,Yes,Yes,No,No,Yes,Yes,Suspected TB
+Maddox,71,Other,Suburban,No,Hypertension,Yes,Yes,Yes,Yes,No,No,No,Yes,No,Suspected TB
+Sage,41,Male,Rural,Yes,Diabetes,No,No,No,No,No,No,Yes,Yes,Yes,Suspected TB
+Morgan,24,Other,Urban,Yes,Asthma,No,No,No,Yes,No,Yes,No,Yes,No,Suspected TB
+Tate,44,Female,Suburban,No,HIV,No,Yes,Yes,No,No,No,Yes,No,No,Normal
+Leighton,45,Male,Suburban,No,Hypertension,Yes,No,No,Yes,Yes,No,No,Yes,No,Suspected TB
+Genesis,57,Female,Urban,Yes,Asthma,No,Yes,No,No,Yes,No,Yes,No,Yes,Suspected TB
+River,75,Male,Suburban,Yes,HIV,Yes,No,No,Yes,No,Yes,Yes,Yes,No,Normal
+Leighton,39,Male,Rural,Yes,Hypertension,No,No,Yes,No,No,Yes,Yes,No,Yes,Abnormal
+Perry,62,Other,Urban,No,None,Yes,No,Yes,No,Yes,No,Yes,Yes,No,Normal
+Tristan,76,Other,Urban,No,Diabetes,No,No,Yes,No,No,Yes,No,Yes,Yes,Suspected TB
+Dawson,31,Male,Urban,No,Asthma,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes,Normal
+Rylan,38,Male,Rural,No,HIV,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Normal
+Jay,23,Other,Urban,No,Asthma,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Abnormal
+Hayden,53,Female,Suburban,Yes,Diabetes,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Suspected TB
+Eli,53,Male,Urban,No,None,Yes,No,No,No,Yes,No,Yes,Yes,Yes,Abnormal
+Quinn,51,Male,Urban,No,HIV,Yes,Yes,No,No,No,Yes,Yes,No,Yes,Abnormal
+Eli,31,Male,Rural,Yes,Asthma,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Abnormal
+Elliot,61,Male,Urban,Yes,Diabetes,No,No,Yes,Yes,No,Yes,Yes,No,Yes,Normal
+Tyler,32,Other,Urban,No,Hypertension,No,Yes,Yes,No,Yes,No,Yes,Yes,No,Normal
+Chase,59,Other,Rural,Yes,HIV,No,Yes,Yes,No,No,No,No,No,No,Normal
+Angel,28,Female,Urban,Yes,None,No,No,Yes,Yes,Yes,Yes,No,No,No,Suspected TB
+Monroe,61,Male,Rural,No,HIV,Yes,Yes,No,No,Yes,No,Yes,No,Yes,Abnormal
+Dallas,40,Other,Rural,No,HIV,No,Yes,Yes,No,Yes,No,No,No,No,Abnormal
+Easton,18,Male,Urban,No,None,No,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Abnormal
+Dominique,40,Other,Urban,Yes,Diabetes,No,Yes,Yes,No,No,No,No,No,No,Normal
+Dominique,57,Male,Urban,No,None,No,No,No,Yes,No,Yes,Yes,No,Yes,Normal
+Taylor,53,Male,Suburban,Yes,Hypertension,No,No,No,No,Yes,Yes,Yes,Yes,Yes,Abnormal
+Dominique,23,Other,Urban,No,Hypertension,Yes,No,No,No,No,No,Yes,No,Yes,Normal
+Jean,20,Female,Rural,No,Asthma,Yes,No,No,Yes,Yes,Yes,Yes,Yes,No,Abnormal
+Nevada,79,Female,Urban,No,HIV,No,No,No,No,Yes,No,Yes,Yes,No,Abnormal
+Kaiya,76,Female,Rural,Yes,None,Yes,Yes,No,No,Yes,Yes,Yes,No,Yes,Normal
+Tyler,48,Male,Suburban,No,HIV,Yes,No,No,Yes,No,No,Yes,No,Yes,Normal
+Sol,62,Other,Suburban,No,Hypertension,No,Yes,Yes,Yes,Yes,Yes,No,No,No,Abnormal
+Marley,26,Other,Suburban,Yes,HIV,Yes,No,No,Yes,No,No,Yes,Yes,No,Abnormal
+Glenn,41,Female,Urban,No,Asthma,Yes,No,No,Yes,Yes,No,Yes,No,No,Normal
+Chris,66,Female,Urban,No,None,Yes,No,Yes,Yes,No,No,No,No,Yes,Normal
+Dawson,79,Male,Urban,Yes,Asthma,Yes,No,No,Yes,Yes,No,Yes,Yes,No,Normal
+Kasey,63,Male,Suburban,No,HIV,No,Yes,No,No,No,Yes,Yes,No,No,Normal
+Robin,48,Other,Urban,Yes,Asthma,No,No,No,Yes,Yes,Yes,No,Yes,No,Suspected TB
+Parker,37,Other,Suburban,No,Asthma,No,No,Yes,No,Yes,Yes,Yes,No,Yes,Normal
+Reagan,41,Female,Urban,Yes,HIV,Yes,Yes,No,No,No,No,Yes,Yes,Yes,Abnormal
+Drew,36,Female,Urban,Yes,HIV,Yes,Yes,No,No,Yes,No,Yes,Yes,Yes,Normal
+Noah,22,Male,Rural,Yes,Asthma,Yes,No,No,No,Yes,No,Yes,No,Yes,Suspected TB
+Riley,47,Male,Urban,Yes,None,Yes,Yes,Yes,Yes,No,No,Yes,No,Yes,Suspected TB
+Kieran,68,Female,Rural,Yes,None,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Abnormal
+True,38,Male,Suburban,No,None,No,No,Yes,No,Yes,Yes,No,No,Yes,Abnormal
+Elliot,38,Other,Suburban,Yes,None,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,Normal
+Frankie,38,Female,Urban,Yes,Asthma,Yes,No,No,Yes,No,Yes,Yes,Yes,Yes,Abnormal
+Sky,18,Male,Suburban,No,None,No,No,Yes,No,Yes,No,Yes,Yes,Yes,Suspected TB
+Hayden,55,Female,Suburban,Yes,HIV,Yes,Yes,No,Yes,No,No,No,No,Yes,Normal
+Bailey,79,Other,Suburban,No,Hypertension,Yes,No,Yes,No,Yes,Yes,No,Yes,Yes,Normal
+Quincy,60,Male,Urban,No,None,No,Yes,No,Yes,No,No,No,No,No,Normal
+Drew,42,Female,Rural,No,Diabetes,Yes,Yes,No,No,No,Yes,No,Yes,Yes,Normal
+Monroe,74,Female,Rural,Yes,Asthma,Yes,No,Yes,No,Yes,Yes,Yes,No,No,Suspected TB
+Avery,25,Male,Urban,Yes,None,No,Yes,No,Yes,Yes,No,Yes,No,No,Suspected TB
+Kendall,23,Other,Suburban,No,Diabetes,No,Yes,Yes,No,Yes,No,No,Yes,No,Normal
+Dana,35,Female,Urban,Yes,Diabetes,No,No,Yes,No,Yes,No,Yes,No,Yes,Normal
+Remy,75,Male,Rural,No,Asthma,No,No,Yes,No,Yes,Yes,Yes,Yes,Yes,Normal
+Izzy,56,Female,Suburban,Yes,Diabetes,Yes,Yes,No,No,No,No,No,Yes,No,Abnormal
+Drew,67,Female,Rural,No,None,Yes,No,No,Yes,Yes,No,Yes,Yes,Yes,Abnormal
+Harlow,74,Female,Urban,No,HIV,Yes,No,Yes,Yes,No,No,Yes,Yes,Yes,Abnormal
+Phoenix,27,Other,Rural,No,HIV,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Normal
+Spencer,39,Other,Urban,Yes,HIV,Yes,No,No,Yes,No,No,Yes,Yes,No,Abnormal
+Jalen,65,Female,Urban,No,None,No,Yes,Yes,No,Yes,Yes,No,Yes,No,Abnormal
+Lennox,47,Other,Urban,Yes,Hypertension,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Normal
+Blaze,49,Male,Urban,No,Hypertension,Yes,Yes,Yes,No,Yes,Yes,No,Yes,No,Abnormal
+Jesse,41,Male,Urban,Yes,HIV,Yes,No,No,Yes,No,Yes,Yes,No,No,Suspected TB
+Nico,69,Female,Urban,No,HIV,Yes,No,Yes,No,Yes,Yes,No,No,No,Abnormal
+Jean,57,Other,Suburban,Yes,Hypertension,No,Yes,No,Yes,Yes,Yes,No,No,No,Abnormal
+Ryan,56,Female,Urban,Yes,None,Yes,No,No,Yes,No,No,Yes,Yes,No,Abnormal
+Blake,35,Female,Suburban,Yes,Asthma,Yes,Yes,No,No,Yes,No,Yes,No,Yes,Abnormal
+Tate,51,Female,Suburban,Yes,HIV,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Abnormal
+Daryl,21,Other,Rural,No,Asthma,Yes,Yes,Yes,No,No,No,Yes,No,No,Abnormal
+Tennessee,71,Female,Suburban,Yes,None,No,No,Yes,No,No,Yes,Yes,No,No,Normal
+Sol,58,Other,Rural,No,Diabetes,Yes,Yes,No,Yes,Yes,Yes,No,No,No,Normal
+Hunter,49,Male,Suburban,No,HIV,No,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Normal
+Kai,37,Male,Urban,No,Diabetes,No,Yes,Yes,Yes,No,Yes,No,Yes,Yes,Abnormal
+Lark,57,Male,Rural,Yes,Asthma,No,Yes,No,No,Yes,Yes,No,No,No,Normal
+Keegan,56,Female,Suburban,No,HIV,Yes,No,Yes,No,No,No,No,No,No,Abnormal
+True,27,Female,Rural,Yes,Diabetes,No,Yes,Yes,No,No,Yes,No,Yes,No,Normal
+Frankie,39,Other,Suburban,Yes,Hypertension,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Normal
+Devon,58,Other,Urban,Yes,Asthma,No,No,No,Yes,No,No,No,No,Yes,Abnormal
+Gale,48,Male,Rural,No,Hypertension,Yes,Yes,Yes,No,No,No,No,Yes,Yes,Abnormal
+Harley,70,Female,Rural,No,Asthma,Yes,Yes,No,Yes,No,No,Yes,No,No,Abnormal
+Chase,39,Other,Suburban,No,Hypertension,No,No,No,No,No,Yes,Yes,No,No,Normal
+Joey,34,Male,Urban,Yes,Asthma,No,No,No,Yes,No,Yes,Yes,Yes,Yes,Suspected TB
+Drew,61,Other,Suburban,Yes,Hypertension,Yes,No,No,No,No,Yes,No,No,Yes,Suspected TB
+Jay,34,Female,Rural,No,HIV,No,No,No,No,No,Yes,Yes,Yes,No,Suspected TB
+Lennon,65,Male,Rural,Yes,Asthma,No,No,No,Yes,No,Yes,No,Yes,Yes,Normal
+Emerson,43,Male,Urban,Yes,Diabetes,No,Yes,Yes,Yes,Yes,No,No,Yes,No,Abnormal
+Rory,78,Male,Urban,No,HIV,No,No,No,No,Yes,No,No,No,Yes,Abnormal
+Nova,76,Other,Rural,No,Diabetes,No,Yes,Yes,No,No,No,No,No,No,Normal
+Blake,68,Female,Rural,Yes,Asthma,Yes,Yes,No,Yes,Yes,Yes,No,No,No,Suspected TB
+Dale,65,Male,Urban,Yes,Asthma,No,No,No,Yes,No,No,Yes,No,No,Abnormal
+Chase,74,Other,Rural,No,None,No,Yes,Yes,No,No,No,Yes,Yes,Yes,Abnormal
+Marley,28,Male,Urban,No,HIV,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,Suspected TB
+Daryl,37,Other,Suburban,Yes,Diabetes,Yes,No,Yes,Yes,Yes,Yes,No,No,No,Suspected TB
+Remy,66,Other,Suburban,Yes,None,No,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,Suspected TB
+Winter,32,Other,Rural,Yes,HIV,Yes,No,Yes,Yes,No,No,Yes,Yes,Yes,Suspected TB
+Blaze,37,Male,Suburban,Yes,Hypertension,No,Yes,Yes,No,No,No,Yes,No,Yes,Suspected TB
+Wynn,36,Male,Urban,Yes,HIV,Yes,No,No,No,No,No,No,Yes,Yes,Suspected TB
+Glenn,72,Female,Suburban,Yes,Hypertension,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,Suspected TB
+Palmer,26,Female,Suburban,Yes,Hypertension,No,No,Yes,Yes,No,No,Yes,Yes,No,Abnormal
+Izzy,23,Female,Urban,Yes,Asthma,No,No,No,No,Yes,Yes,No,Yes,No,Suspected TB
+Alex,40,Other,Suburban,Yes,Asthma,No,Yes,No,No,No,No,Yes,No,No,Suspected TB
+Gale,73,Other,Rural,No,Asthma,No,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Normal
+Dominique,31,Other,Rural,Yes,Asthma,No,No,No,Yes,No,No,Yes,No,Yes,Suspected TB
+Gentry,66,Female,Suburban,Yes,Diabetes,No,Yes,No,No,Yes,No,Yes,No,No,Abnormal
+Kieran,31,Other,Urban,Yes,Asthma,No,No,Yes,Yes,Yes,No,Yes,Yes,No,Normal
+Justice,56,Female,Rural,Yes,None,Yes,Yes,Yes,Yes,No,No,No,No,Yes,Abnormal
+Dale,34,Other,Urban,Yes,None,Yes,No,No,No,No,No,No,Yes,Yes,Suspected TB
+Zion,74,Other,Rural,Yes,Hypertension,Yes,No,No,Yes,Yes,No,No,No,Yes,Suspected TB
+Frankie,32,Female,Urban,No,Hypertension,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes,Normal
+Beau,65,Female,Rural,No,None,No,No,Yes,Yes,Yes,Yes,No,Yes,No,Normal
+Arden,42,Female,Urban,Yes,None,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Abnormal
+Reign,54,Female,Urban,Yes,Hypertension,Yes,No,Yes,No,Yes,No,No,No,No,Normal
+Chris,58,Female,Urban,Yes,None,Yes,No,Yes,Yes,No,No,No,Yes,Yes,Suspected TB
+Quincy,58,Female,Urban,Yes,Diabetes,No,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Suspected TB
+Lennon,26,Female,Rural,No,HIV,No,No,Yes,No,Yes,Yes,No,Yes,No,Normal
+Rowan,28,Female,Urban,Yes,Diabetes,No,Yes,No,Yes,No,Yes,Yes,Yes,Yes,Normal
+Rylan,38,Other,Urban,Yes,Diabetes,Yes,No,Yes,Yes,Yes,No,Yes,No,Yes,Suspected TB
+Kendall,68,Female,Urban,Yes,None,Yes,Yes,Yes,No,No,Yes,Yes,No,No,Normal
+Valentine,44,Male,Suburban,Yes,Hypertension,Yes,Yes,No,No,No,Yes,Yes,Yes,Yes,Suspected TB
+Tate,79,Other,Suburban,Yes,Diabetes,No,No,Yes,No,Yes,Yes,Yes,Yes,No,Suspected TB
+Remington,61,Male,Suburban,Yes,HIV,Yes,No,Yes,Yes,No,Yes,No,Yes,Yes,Suspected TB
+Genesis,47,Other,Rural,Yes,Hypertension,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Abnormal
+Sasha,67,Female,Suburban,No,None,No,No,Yes,No,Yes,No,No,No,No,Abnormal
+Kai,56,Female,Rural,Yes,HIV,No,No,No,No,No,Yes,No,Yes,Yes,Suspected TB
+Eden,42,Other,Suburban,Yes,Diabetes,Yes,Yes,No,No,No,No,Yes,No,Yes,Normal
+Gale,58,Male,Urban,No,Asthma,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,Abnormal
+Tyler,31,Male,Urban,Yes,HIV,No,No,No,Yes,Yes,Yes,No,Yes,No,Suspected TB
+Tyler,29,Other,Urban,Yes,None,Yes,Yes,Yes,No,Yes,No,Yes,Yes,Yes,Suspected TB
+Cassidy,69,Female,Urban,Yes,None,No,No,Yes,Yes,No,Yes,Yes,No,No,Abnormal
+Rowan,28,Other,Urban,Yes,Asthma,No,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Abnormal
+Easton,53,Male,Urban,No,Diabetes,No,No,No,Yes,Yes,No,No,Yes,No,Normal
+Noah,47,Male,Suburban,Yes,Asthma,No,No,No,Yes,No,Yes,Yes,No,No,Abnormal
+Eli,35,Female,Urban,Yes,Hypertension,No,No,Yes,No,Yes,No,Yes,Yes,No,Suspected TB
+Sawyer,71,Female,Suburban,No,Hypertension,No,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Suspected TB
+Oakley,69,Other,Rural,No,Asthma,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Abnormal
+Dallas,66,Female,Suburban,No,None,No,No,Yes,No,Yes,No,No,Yes,No,Suspected TB
+Phoenix,42,Other,Rural,No,Diabetes,Yes,No,Yes,Yes,Yes,No,No,No,No,Normal
+Reign,36,Female,Rural,No,HIV,Yes,No,Yes,No,No,Yes,Yes,Yes,No,Abnormal
+Spencer,21,Other,Urban,Yes,Hypertension,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Abnormal
+Adrian,19,Other,Suburban,No,HIV,No,No,No,Yes,Yes,No,No,Yes,No,Suspected TB
+Zion,25,Other,Rural,Yes,HIV,Yes,No,Yes,No,Yes,No,Yes,No,Yes,Abnormal
+Wynn,61,Male,Urban,Yes,HIV,Yes,Yes,No,No,Yes,Yes,Yes,Yes,No,Suspected TB
+Sawyer,71,Male,Rural,Yes,HIV,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Yes,Suspected TB
+Dakota,33,Male,Suburban,Yes,None,No,Yes,Yes,No,No,No,Yes,No,Yes,Normal
+Eli,65,Female,Rural,Yes,Hypertension,Yes,Yes,Yes,Yes,Yes,No,No,No,No,Abnormal
+Dakota,39,Male,Urban,Yes,Hypertension,No,Yes,No,Yes,Yes,Yes,Yes,No,No,Suspected TB
+Kieran,50,Female,Rural,No,Diabetes,Yes,Yes,No,No,No,No,Yes,Yes,Yes,Abnormal
+Zion,43,Other,Suburban,No,None,No,No,Yes,Yes,Yes,Yes,No,No,Yes,Normal
+Toni,71,Female,Suburban,Yes,HIV,No,Yes,No,Yes,Yes,No,No,Yes,Yes,Normal
+Grey,20,Female,Rural,No,HIV,No,Yes,No,No,Yes,Yes,No,Yes,Yes,Normal
+Remington,68,Other,Suburban,Yes,Diabetes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,No,Abnormal
+Karter,49,Other,Rural,No,HIV,Yes,No,Yes,No,No,Yes,Yes,Yes,No,Abnormal
+Sol,40,Other,Rural,Yes,None,Yes,No,Yes,No,Yes,Yes,Yes,No,No,Normal
+Dawson,36,Male,Urban,No,Asthma,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Abnormal
+Perry,40,Other,Rural,No,Asthma,No,Yes,No,No,No,Yes,Yes,No,No,Suspected TB
+Blair,72,Other,Rural,No,Diabetes,Yes,Yes,No,No,Yes,No,No,No,Yes,Normal
+London,34,Other,Rural,Yes,HIV,Yes,No,Yes,Yes,Yes,Yes,Yes,No,No,Abnormal
+Lark,77,Female,Urban,Yes,Hypertension,No,No,No,No,Yes,Yes,Yes,Yes,No,Suspected TB
+Dallas,72,Female,Suburban,Yes,Asthma,No,No,Yes,No,Yes,No,No,No,Yes,Suspected TB
+Reese,67,Male,Urban,Yes,Diabetes,Yes,Yes,No,Yes,No,Yes,Yes,Yes,Yes,Suspected TB
+Kieran,25,Male,Urban,Yes,HIV,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Normal
+Zion,65,Female,Urban,No,Hypertension,Yes,Yes,No,No,No,Yes,No,No,Yes,Abnormal
+Case,75,Male,Urban,Yes,None,No,No,No,Yes,No,No,No,Yes,Yes,Suspected TB
+Blaze,68,Male,Suburban,Yes,HIV,No,No,No,Yes,Yes,No,Yes,No,Yes,Abnormal
+Grayson,18,Female,Suburban,No,Hypertension,No,No,No,Yes,No,Yes,Yes,No,No,Suspected TB
+Joey,35,Male,Suburban,No,HIV,No,Yes,No,No,Yes,Yes,Yes,No,Yes,Normal
+Grayson,26,Male,Urban,No,Asthma,Yes,Yes,Yes,No,No,Yes,No,Yes,Yes,Suspected TB
+Taylor,67,Male,Urban,No,Diabetes,No,No,Yes,No,No,Yes,Yes,No,Yes,Abnormal
+Dale,65,Female,Urban,Yes,Diabetes,No,Yes,Yes,No,Yes,Yes,Yes,No,No,Abnormal
+Harlow,31,Male,Urban,Yes,Asthma,No,Yes,Yes,No,Yes,No,Yes,No,Yes,Normal
+Beau,63,Other,Suburban,No,HIV,No,Yes,No,No,Yes,Yes,No,No,Yes,Normal
+Maddox,42,Female,Urban,Yes,Asthma,No,No,Yes,Yes,Yes,No,No,No,No,Abnormal
+Logan,61,Other,Suburban,Yes,Diabetes,No,No,Yes,No,No,Yes,No,No,No,Suspected TB
+Harlow,29,Other,Suburban,No,None,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Suspected TB
+Addison,21,Female,Urban,No,Diabetes,Yes,No,Yes,Yes,No,No,No,No,No,Suspected TB
+Jaden,35,Male,Urban,Yes,None,Yes,No,Yes,No,Yes,Yes,No,Yes,Yes,Abnormal
+Oakley,34,Female,Suburban,Yes,Asthma,No,No,No,No,Yes,No,Yes,Yes,Yes,Suspected TB
+Blaze,65,Female,Urban,No,Asthma,No,No,No,Yes,Yes,Yes,No,Yes,No,Abnormal
+Remy,25,Male,Suburban,Yes,HIV,No,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Abnormal
+Cameron,21,Male,Rural,Yes,Asthma,Yes,No,No,Yes,Yes,No,Yes,Yes,No,Suspected TB
+Brooklyn,44,Other,Rural,Yes,Diabetes,No,No,Yes,No,No,No,Yes,No,No,Suspected TB
+Milan,69,Male,Urban,Yes,Diabetes,Yes,No,No,No,No,No,No,No,Yes,Suspected TB
+Dorian,75,Male,Urban,Yes,Hypertension,Yes,No,No,Yes,No,Yes,Yes,Yes,No,Abnormal
+Toby,43,Female,Urban,No,Hypertension,No,No,No,No,Yes,Yes,No,Yes,Yes,Abnormal
+Nico,28,Other,Rural,Yes,Hypertension,No,Yes,No,No,No,Yes,No,No,No,Normal
+Dakota,51,Female,Suburban,Yes,Asthma,Yes,No,Yes,No,No,Yes,Yes,Yes,No,Normal
+Taylor,33,Other,Rural,Yes,HIV,No,No,No,No,Yes,Yes,Yes,No,No,Abnormal
+Cameron,61,Female,Suburban,No,None,Yes,Yes,No,No,Yes,Yes,Yes,Yes,No,Suspected TB
+Perry,49,Female,Rural,No,Asthma,Yes,Yes,Yes,Yes,No,No,No,No,No,Abnormal
+Justice,37,Male,Urban,Yes,Hypertension,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Abnormal
+Zola,28,Female,Suburban,Yes,Hypertension,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Suspected TB
+Jesse,54,Male,Rural,No,Asthma,No,No,Yes,Yes,Yes,No,No,Yes,No,Suspected TB
+Vesper,61,Other,Rural,No,Hypertension,Yes,Yes,Yes,No,No,Yes,No,No,No,Normal
+Wynn,33,Other,Urban,Yes,Hypertension,Yes,No,No,No,Yes,Yes,No,No,Yes,Abnormal
+Ryan,45,Other,Suburban,Yes,Asthma,No,No,No,No,No,Yes,No,Yes,No,Normal
+Sasha,70,Male,Rural,No,Asthma,No,No,Yes,No,Yes,No,No,Yes,Yes,Normal
+Eli,47,Female,Suburban,Yes,Diabetes,No,Yes,Yes,No,Yes,Yes,No,No,Yes,Abnormal
+Paris,60,Other,Suburban,Yes,HIV,Yes,No,No,No,Yes,Yes,No,Yes,No,Normal
+Jules,35,Male,Rural,No,Asthma,Yes,No,Yes,Yes,No,Yes,Yes,No,No,Abnormal
+Sydney,70,Other,Rural,Yes,HIV,No,No,No,No,No,Yes,No,No,Yes,Normal
+Gentry,30,Male,Urban,No,HIV,Yes,No,Yes,No,No,No,Yes,No,Yes,Abnormal
+Hayden,71,Other,Suburban,No,Asthma,No,Yes,Yes,Yes,No,Yes,No,Yes,Yes,Abnormal
+True,39,Female,Suburban,Yes,None,No,No,No,No,Yes,Yes,Yes,Yes,No,Suspected TB
+Presley,70,Other,Rural,No,Hypertension,Yes,Yes,Yes,No,No,Yes,No,Yes,No,Normal
+Presley,25,Female,Rural,No,Hypertension,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,Normal
+Toni,73,Male,Rural,Yes,Hypertension,No,No,No,No,No,Yes,No,Yes,No,Suspected TB
+Emerson,36,Other,Rural,No,Asthma,No,Yes,Yes,Yes,No,No,No,No,Yes,Abnormal
+Harley,24,Other,Suburban,Yes,Diabetes,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Yes,Abnormal
+Sterling,61,Male,Rural,Yes,Asthma,No,No,Yes,No,No,Yes,No,Yes,No,Normal
+Skylar,78,Female,Rural,No,Diabetes,No,Yes,Yes,No,Yes,No,Yes,Yes,Yes,Abnormal
+Dakari,22,Male,Rural,No,Asthma,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Normal
+Linden,71,Female,Urban,No,Hypertension,No,Yes,No,Yes,Yes,Yes,Yes,No,No,Suspected TB
+Jesse,69,Male,Suburban,No,None,Yes,No,Yes,No,Yes,Yes,Yes,Yes,No,Normal
+Ellis,46,Male,Suburban,Yes,Hypertension,Yes,Yes,No,No,No,No,No,Yes,Yes,Normal
+Karter,39,Other,Urban,No,Diabetes,No,Yes,No,No,No,No,Yes,No,No,Suspected TB
+Reign,36,Male,Urban,Yes,Hypertension,Yes,Yes,No,No,No,No,No,Yes,No,Normal
+Shawn,52,Female,Rural,No,Hypertension,No,Yes,Yes,No,Yes,Yes,No,No,Yes,Normal
+Beau,62,Male,Suburban,No,HIV,Yes,No,Yes,Yes,Yes,Yes,Yes,No,Yes,Normal
+Jesse,42,Female,Urban,Yes,HIV,No,No,Yes,No,Yes,No,Yes,No,No,Abnormal
+Rowan,40,Other,Rural,No,HIV,No,Yes,Yes,No,Yes,Yes,No,Yes,No,Abnormal
+River,64,Female,Suburban,Yes,Hypertension,No,No,Yes,No,Yes,Yes,Yes,No,No,Suspected TB
+Palmer,35,Male,Suburban,No,Hypertension,Yes,Yes,No,Yes,No,No,Yes,No,No,Normal
+Lyric,48,Female,Rural,Yes,HIV,Yes,Yes,No,No,Yes,No,Yes,No,Yes,Normal
+Hunter,41,Female,Suburban,Yes,Asthma,Yes,Yes,Yes,No,No,Yes,Yes,No,No,Normal
+Dorian,47,Male,Rural,Yes,Hypertension,No,No,Yes,No,Yes,No,No,Yes,Yes,Suspected TB
+Finley,48,Female,Suburban,Yes,HIV,No,No,No,Yes,No,Yes,Yes,No,No,Abnormal
+Quinn,71,Other,Suburban,Yes,Asthma,Yes,Yes,No,No,Yes,Yes,No,Yes,Yes,Suspected TB
+Tate,72,Male,Suburban,Yes,Asthma,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Abnormal
+Maddox,56,Female,Rural,Yes,Diabetes,No,No,No,No,No,No,No,Yes,No,Normal
+Morgan,23,Other,Suburban,No,Hypertension,No,No,No,Yes,No,Yes,Yes,No,Yes,Normal
+Everett,31,Male,Rural,No,Diabetes,No,Yes,Yes,Yes,Yes,No,No,No,Yes,Normal
+Parker,73,Male,Suburban,Yes,HIV,No,No,Yes,Yes,No,No,Yes,Yes,No,Suspected TB
+Nova,60,Male,Suburban,Yes,Diabetes,No,No,Yes,No,Yes,Yes,No,No,Yes,Abnormal
+Brett,69,Other,Suburban,No,HIV,No,No,Yes,No,Yes,Yes,No,Yes,No,Suspected TB
+Nevada,57,Male,Rural,No,HIV,Yes,No,No,Yes,Yes,No,Yes,Yes,No,Abnormal
+Rowan,28,Male,Urban,No,Asthma,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Normal
+West,52,Other,Suburban,No,Hypertension,Yes,No,No,Yes,Yes,No,No,No,Yes,Normal
+Quinn,45,Other,Rural,No,Asthma,Yes,No,Yes,Yes,No,Yes,Yes,No,No,Abnormal
+Kyrie,58,Female,Suburban,Yes,Hypertension,Yes,Yes,No,No,No,No,No,No,No,Suspected TB
+Denver,56,Male,Rural,No,None,Yes,No,Yes,No,Yes,No,No,Yes,Yes,Abnormal
+Kyrie,36,Female,Urban,No,Diabetes,No,No,Yes,Yes,No,Yes,No,Yes,No,Normal
+Grey,39,Female,Suburban,Yes,Hypertension,Yes,Yes,No,Yes,No,Yes,No,Yes,No,Suspected TB
+Dallas,18,Female,Urban,Yes,Asthma,No,Yes,Yes,Yes,No,No,No,No,No,Abnormal
+Tennessee,25,Female,Suburban,No,HIV,Yes,No,Yes,No,No,No,No,No,Yes,Normal
+Kieran,48,Other,Urban,No,Hypertension,No,No,No,No,Yes,Yes,No,Yes,No,Suspected TB
+Shawn,49,Other,Rural,No,Hypertension,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes,Suspected TB
+Rylan,36,Other,Urban,No,None,No,Yes,Yes,Yes,No,No,Yes,Yes,No,Suspected TB
+Dallas,31,Other,Rural,No,Diabetes,Yes,Yes,No,No,Yes,Yes,Yes,No,Yes,Suspected TB
+Kasey,58,Male,Suburban,No,HIV,Yes,Yes,Yes,No,No,No,Yes,Yes,No,Abnormal
+Sasha,69,Other,Rural,Yes,Hypertension,No,Yes,No,No,No,Yes,Yes,No,No,Normal
+Finley,50,Other,Suburban,Yes,Hypertension,Yes,Yes,No,Yes,Yes,No,Yes,No,No,Abnormal
+Daryl,39,Male,Urban,Yes,HIV,Yes,Yes,Yes,Yes,No,No,No,No,No,Suspected TB
+Quinn,18,Male,Urban,Yes,Hypertension,Yes,No,No,Yes,Yes,No,No,No,Yes,Abnormal
+Eden,79,Male,Rural,No,Hypertension,No,No,Yes,Yes,Yes,Yes,No,Yes,No,Suspected TB
+Spencer,40,Other,Urban,Yes,HIV,Yes,Yes,No,No,Yes,No,No,No,Yes,Normal
+Cameron,61,Other,Urban,No,HIV,Yes,Yes,Yes,No,No,Yes,No,Yes,No,Normal
+Harley,67,Other,Suburban,No,Hypertension,No,No,No,Yes,No,Yes,Yes,No,No,Abnormal
+Toby,71,Other,Rural,Yes,Asthma,No,No,Yes,Yes,No,Yes,No,Yes,No,Suspected TB
+Jaden,56,Male,Suburban,Yes,Asthma,No,No,Yes,No,No,No,No,No,Yes,Abnormal
+Avery,25,Female,Suburban,No,Hypertension,Yes,No,Yes,No,Yes,No,Yes,Yes,Yes,Abnormal
+Chase,38,Female,Rural,No,Asthma,Yes,No,Yes,No,No,Yes,Yes,Yes,No,Suspected TB
+Vesper,42,Male,Urban,No,Hypertension,No,No,No,No,No,No,No,Yes,No,Normal
+Ryan,19,Other,Urban,No,HIV,No,Yes,No,Yes,Yes,No,Yes,Yes,No,Suspected TB
+Lennon,24,Female,Urban,Yes,Hypertension,Yes,No,No,Yes,Yes,Yes,Yes,Yes,No,Suspected TB
+Maddox,31,Male,Urban,Yes,Asthma,No,Yes,No,Yes,No,No,No,Yes,Yes,Suspected TB
+Jesse,69,Female,Urban,No,None,Yes,Yes,No,No,No,No,Yes,No,Yes,Abnormal
+Hunter,63,Female,Suburban,No,HIV,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Yes,Suspected TB
+Phoenix,63,Female,Suburban,No,Asthma,Yes,No,No,Yes,No,No,No,Yes,No,Abnormal
+Dakota,77,Male,Rural,Yes,HIV,No,Yes,No,Yes,Yes,No,No,Yes,Yes,Abnormal
+Briar,18,Male,Suburban,Yes,None,No,Yes,No,Yes,No,No,Yes,Yes,No,Suspected TB
+Kennedy,43,Male,Suburban,No,HIV,No,Yes,Yes,Yes,Yes,No,No,No,Yes,Suspected TB
+Remington,53,Male,Urban,No,None,Yes,No,Yes,No,No,Yes,Yes,Yes,No,Normal
+Kyrie,78,Male,Urban,Yes,Diabetes,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,Suspected TB
+Spencer,66,Other,Suburban,No,None,No,No,No,No,Yes,Yes,Yes,Yes,No,Suspected TB
+Indigo,49,Other,Suburban,Yes,HIV,Yes,No,No,No,Yes,Yes,No,Yes,No,Suspected TB
+Maddox,58,Other,Urban,No,None,Yes,No,Yes,Yes,No,Yes,Yes,Yes,Yes,Abnormal
+Devon,18,Other,Urban,Yes,Hypertension,Yes,No,Yes,Yes,No,No,No,No,Yes,Normal
+Dakota,21,Other,Urban,No,Diabetes,Yes,Yes,No,No,Yes,No,Yes,Yes,Yes,Abnormal
+Paris,69,Other,Urban,No,Asthma,No,Yes,No,Yes,No,No,Yes,No,No,Abnormal
+Milan,76,Male,Rural,No,Asthma,Yes,No,Yes,Yes,Yes,No,No,No,Yes,Normal
+Lane,21,Female,Urban,No,Asthma,No,No,Yes,No,No,No,Yes,Yes,Yes,Suspected TB
+Lark,61,Female,Urban,Yes,HIV,Yes,No,No,Yes,Yes,Yes,Yes,No,No,Normal
+Nevada,66,Female,Suburban,No,HIV,Yes,No,No,Yes,No,No,Yes,Yes,Yes,Normal
+Indy,68,Female,Suburban,Yes,Diabetes,No,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Normal
+Genesis,36,Female,Urban,No,HIV,Yes,Yes,No,Yes,No,No,Yes,No,No,Normal
+Indy,23,Female,Suburban,No,Hypertension,No,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Suspected TB
+Addison,18,Female,Urban,No,HIV,No,No,No,No,No,No,No,Yes,No,Normal
+Blaze,31,Male,Urban,Yes,None,Yes,Yes,Yes,No,No,Yes,No,No,No,Suspected TB
+Finley,38,Male,Urban,Yes,Hypertension,No,Yes,No,Yes,No,No,No,No,Yes,Abnormal
+Skyler,61,Female,Rural,Yes,None,No,No,No,No,Yes,Yes,No,No,Yes,Suspected TB
+Cruz,76,Female,Urban,Yes,HIV,Yes,No,Yes,No,No,No,Yes,Yes,Yes,Suspected TB
+Alex,68,Other,Urban,Yes,None,No,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Normal
+Zion,31,Other,Suburban,Yes,None,No,No,Yes,Yes,No,No,Yes,Yes,No,Suspected TB
+Oaklyn,35,Female,Suburban,No,HIV,No,Yes,No,Yes,Yes,No,No,No,Yes,Abnormal
+Skylar,76,Other,Urban,Yes,Diabetes,No,Yes,No,Yes,No,No,Yes,No,Yes,Suspected TB
+Paris,64,Male,Urban,Yes,HIV,Yes,Yes,Yes,No,No,No,No,No,Yes,Abnormal
+Eli,43,Female,Urban,Yes,Asthma,Yes,Yes,Yes,No,Yes,No,No,Yes,Yes,Normal
+Val,36,Female,Urban,Yes,None,No,No,Yes,No,No,Yes,Yes,No,Yes,Suspected TB
+Cruz,49,Female,Suburban,Yes,Diabetes,No,Yes,Yes,No,No,No,No,Yes,No,Normal
+Reagan,61,Other,Urban,No,Diabetes,Yes,No,Yes,Yes,No,No,No,No,No,Abnormal
+Everett,55,Female,Suburban,Yes,Hypertension,No,No,No,Yes,No,No,No,Yes,Yes,Abnormal
+Zion,58,Male,Urban,No,HIV,Yes,No,No,Yes,Yes,Yes,No,Yes,No,Normal
+Case,19,Male,Rural,Yes,Diabetes,No,No,Yes,No,Yes,Yes,No,Yes,No,Abnormal
+Dana,47,Female,Rural,Yes,Diabetes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,Abnormal
+Riley,39,Male,Suburban,No,None,Yes,No,No,No,Yes,Yes,No,No,Yes,Abnormal
+Tegan,30,Other,Urban,Yes,Hypertension,Yes,No,No,No,No,Yes,Yes,No,No,Abnormal
+Quinn,49,Female,Rural,No,Hypertension,No,Yes,No,No,No,Yes,No,No,No,Suspected TB
+Nova,48,Other,Suburban,Yes,Hypertension,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Abnormal
+Arden,42,Female,Suburban,Yes,Asthma,No,No,No,No,No,No,Yes,No,No,Abnormal
+Kaiya,55,Male,Rural,Yes,Diabetes,Yes,No,No,No,Yes,No,Yes,Yes,No,Normal
+Brooklyn,45,Other,Suburban,Yes,Asthma,Yes,Yes,Yes,No,No,No,No,Yes,Yes,Abnormal
+Micah,70,Other,Rural,Yes,HIV,Yes,No,Yes,No,No,No,No,No,Yes,Normal
+Rylan,48,Other,Urban,No,Hypertension,Yes,No,Yes,No,No,No,Yes,No,No,Suspected TB
+Zane,56,Male,Rural,No,Diabetes,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Normal
+Lyric,66,Female,Urban,No,Asthma,No,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Abnormal
+Arden,77,Other,Rural,No,Hypertension,No,Yes,No,Yes,No,Yes,Yes,Yes,Yes,Abnormal
+Tate,46,Male,Rural,No,Hypertension,Yes,No,Yes,No,No,No,Yes,Yes,No,Suspected TB
+Eli,24,Other,Suburban,No,Asthma,No,Yes,Yes,Yes,No,No,No,Yes,No,Normal
+Leslie,65,Female,Urban,No,Asthma,Yes,No,No,No,No,No,Yes,Yes,No,Abnormal
+Vesper,55,Male,Suburban,Yes,None,No,Yes,No,Yes,Yes,No,Yes,Yes,No,Normal
+Rylan,52,Male,Urban,Yes,HIV,No,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Normal
+Jamie,28,Other,Rural,No,None,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Suspected TB
+Sam,75,Male,Rural,Yes,Diabetes,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Normal
+Chris,36,Male,Urban,Yes,Diabetes,Yes,No,Yes,Yes,No,Yes,Yes,No,Yes,Abnormal
+Nevada,52,Female,Rural,Yes,Diabetes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Abnormal
+Dawson,41,Male,Rural,No,Asthma,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Abnormal
+Chris,37,Female,Urban,Yes,None,No,No,No,No,Yes,Yes,Yes,Yes,No,Normal
+Rowan,28,Female,Suburban,No,Hypertension,Yes,Yes,No,No,No,Yes,No,No,No,Normal
+Aubrey,34,Female,Suburban,Yes,Hypertension,No,No,Yes,Yes,No,No,Yes,Yes,Yes,Normal
+Parker,18,Female,Suburban,No,HIV,No,Yes,No,No,Yes,Yes,No,No,No,Abnormal
+Dorian,79,Male,Urban,Yes,HIV,Yes,Yes,No,No,Yes,No,Yes,No,Yes,Normal
+Reign,63,Male,Urban,No,None,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Suspected TB
+Logan,61,Female,Urban,Yes,HIV,No,No,No,Yes,No,Yes,Yes,No,Yes,Normal
+Logan,24,Male,Urban,No,Hypertension,Yes,Yes,Yes,No,Yes,No,No,No,Yes,Suspected TB
+Winter,42,Male,Suburban,Yes,Asthma,Yes,Yes,Yes,No,No,Yes,No,No,No,Normal
+Chase,46,Other,Rural,Yes,Diabetes,Yes,No,No,No,Yes,No,Yes,No,No,Suspected TB
+Izzy,77,Male,Rural,Yes,Asthma,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Yes,Normal
+Peyton,54,Male,Suburban,No,Diabetes,No,No,No,Yes,No,No,Yes,Yes,Yes,Suspected TB
+Briar,30,Male,Rural,No,Diabetes,No,No,Yes,No,Yes,Yes,Yes,No,No,Suspected TB
+Nevada,53,Female,Suburban,Yes,Hypertension,Yes,Yes,No,No,No,No,Yes,Yes,Yes,Abnormal
+Noah,27,Male,Rural,No,Hypertension,No,No,No,No,No,Yes,No,Yes,No,Normal
+Chris,76,Other,Suburban,No,HIV,No,No,Yes,No,No,No,No,No,No,Normal
+Zola,40,Male,Urban,No,Diabetes,Yes,Yes,No,No,Yes,Yes,No,No,No,Suspected TB
+Sonny,52,Male,Urban,Yes,Hypertension,No,Yes,No,No,Yes,No,No,No,Yes,Suspected TB
+Tyler,59,Male,Urban,No,Diabetes,No,Yes,No,Yes,Yes,No,No,No,Yes,Suspected TB
+Leighton,77,Other,Suburban,No,None,Yes,No,No,Yes,No,No,Yes,No,Yes,Suspected TB
+Nico,68,Female,Rural,Yes,Diabetes,No,No,Yes,No,Yes,No,No,No,No,Suspected TB
+Maddox,45,Female,Urban,Yes,Hypertension,No,No,Yes,Yes,Yes,No,No,No,Yes,Normal
+Jay,27,Female,Suburban,Yes,Hypertension,No,Yes,No,Yes,Yes,Yes,No,No,No,Suspected TB
+Denver,37,Male,Suburban,No,Hypertension,No,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Abnormal
+True,77,Other,Urban,Yes,None,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Normal
+Elliot,25,Female,Suburban,Yes,None,No,Yes,Yes,No,Yes,Yes,No,Yes,No,Suspected TB
+Phoenix,72,Female,Suburban,No,Hypertension,No,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Abnormal
+Lark,34,Female,Rural,Yes,None,No,No,Yes,No,Yes,Yes,No,No,Yes,Suspected TB
+Marlow,34,Female,Rural,No,None,Yes,Yes,Yes,No,No,No,Yes,Yes,Yes,Abnormal
+Bailey,20,Male,Rural,Yes,Asthma,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,No,Normal
+Dorian,73,Other,Urban,Yes,Asthma,No,Yes,No,Yes,No,Yes,Yes,Yes,Yes,Abnormal
+Sloan,22,Other,Urban,No,Asthma,Yes,Yes,Yes,No,Yes,No,Yes,Yes,Yes,Abnormal
+Remy,56,Other,Rural,No,None,Yes,No,No,Yes,No,Yes,Yes,Yes,Yes,Normal
+Taylor,36,Female,Urban,No,None,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,Normal
+Zane,18,Male,Rural,Yes,None,No,Yes,No,No,Yes,No,No,No,Yes,Suspected TB
+Toby,59,Male,Rural,No,None,Yes,Yes,Yes,Yes,No,Yes,No,Yes,No,Abnormal
+Mason,59,Female,Rural,Yes,HIV,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Abnormal
+Ali,44,Other,Suburban,Yes,Diabetes,Yes,No,Yes,No,Yes,No,Yes,Yes,No,Abnormal
+Briar,28,Female,Suburban,Yes,None,Yes,No,Yes,Yes,No,Yes,No,No,No,Abnormal
+Dana,49,Female,Suburban,Yes,None,No,Yes,No,No,Yes,Yes,No,No,Yes,Suspected TB
+Linden,20,Female,Rural,No,Asthma,No,No,Yes,No,No,No,Yes,No,Yes,Abnormal
+Lyric,65,Other,Rural,No,None,Yes,No,Yes,Yes,No,No,Yes,Yes,No,Normal
+Hayden,31,Other,Rural,Yes,Asthma,No,No,Yes,No,No,No,No,No,Yes,Normal
+Linden,51,Female,Suburban,No,HIV,Yes,Yes,No,No,No,No,No,No,Yes,Normal
+Vesper,57,Female,Suburban,No,HIV,Yes,No,No,No,Yes,Yes,No,No,Yes,Normal
+Finley,27,Other,Urban,No,Hypertension,No,No,No,No,Yes,Yes,Yes,Yes,No,Suspected TB
+Sloan,36,Male,Urban,Yes,Diabetes,Yes,No,No,No,Yes,No,Yes,Yes,No,Suspected TB
+Eden,19,Male,Rural,No,None,No,No,Yes,Yes,No,No,Yes,No,Yes,Suspected TB
+Tyler,53,Female,Suburban,No,Hypertension,Yes,No,No,Yes,No,Yes,Yes,Yes,Yes,Suspected TB
+Presley,73,Female,Suburban,No,Hypertension,Yes,No,No,No,Yes,Yes,No,No,Yes,Suspected TB
+Lennon,38,Female,Urban,Yes,HIV,Yes,No,Yes,No,Yes,No,No,Yes,No,Normal
+Zephyr,79,Female,Suburban,No,Hypertension,No,Yes,Yes,No,No,No,Yes,No,No,Normal
+Eli,29,Female,Urban,Yes,Diabetes,Yes,Yes,Yes,Yes,No,No,Yes,No,Yes,Abnormal
+Skyler,64,Other,Urban,Yes,Diabetes,No,No,No,Yes,No,No,No,No,No,Suspected TB
+Oaklyn,64,Female,Urban,Yes,None,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Normal
+Luca,27,Male,Urban,Yes,None,No,No,No,No,No,Yes,Yes,No,Yes,Abnormal
+Dominique,71,Male,Rural,Yes,Diabetes,No,Yes,No,Yes,No,No,No,No,No,Abnormal
+Blake,19,Female,Suburban,No,HIV,Yes,Yes,Yes,No,No,Yes,No,No,Yes,Normal
+Grey,74,Other,Rural,Yes,Diabetes,Yes,No,Yes,No,Yes,No,No,Yes,Yes,Abnormal
+Logan,58,Other,Suburban,Yes,Asthma,Yes,Yes,Yes,No,No,No,No,Yes,No,Normal
+Spencer,26,Male,Suburban,Yes,HIV,Yes,No,No,No,Yes,Yes,Yes,Yes,Yes,Abnormal
+Tatum,54,Female,Rural,Yes,None,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Yes,Normal
+Dallas,57,Other,Rural,Yes,Diabetes,Yes,No,No,Yes,No,Yes,No,Yes,Yes,Suspected TB
+Tristan,30,Male,Rural,No,Hypertension,Yes,No,No,Yes,Yes,No,No,Yes,Yes,Abnormal
+Dana,27,Male,Urban,No,Asthma,No,No,No,No,Yes,No,Yes,Yes,No,Suspected TB
+Jordan,47,Male,Suburban,Yes,Diabetes,No,Yes,No,No,Yes,No,Yes,No,Yes,Suspected TB
+August,77,Male,Suburban,Yes,None,No,Yes,No,No,Yes,No,Yes,No,No,Abnormal
+Leighton,33,Male,Rural,Yes,Asthma,No,Yes,No,No,Yes,Yes,No,No,No,Normal
+Keegan,24,Male,Rural,Yes,Diabetes,No,No,No,No,Yes,Yes,Yes,Yes,Yes,Suspected TB
+Reign,66,Male,Urban,No,Hypertension,Yes,No,Yes,Yes,Yes,No,No,No,No,Suspected TB
+Chase,20,Female,Suburban,Yes,Asthma,No,Yes,Yes,Yes,No,Yes,No,No,No,Normal
+Grey,57,Female,Rural,No,Asthma,Yes,Yes,No,No,No,Yes,No,Yes,No,Abnormal
+Bryce,35,Female,Rural,No,Hypertension,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,Normal
+Robin,21,Male,Rural,Yes,None,No,No,No,Yes,Yes,No,Yes,Yes,No,Suspected TB
+Maddox,43,Female,Rural,No,None,Yes,Yes,No,Yes,No,No,Yes,Yes,No,Suspected TB
+Finley,68,Female,Rural,Yes,Asthma,No,No,Yes,Yes,Yes,Yes,No,No,No,Suspected TB
+Zane,64,Male,Urban,Yes,None,No,No,Yes,Yes,No,Yes,No,Yes,Yes,Suspected TB
+Brooklyn,44,Female,Rural,No,Asthma,No,Yes,No,Yes,Yes,No,No,Yes,No,Abnormal
+Jules,47,Female,Rural,No,HIV,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Suspected TB
+Cassidy,49,Other,Rural,No,None,No,Yes,No,No,No,No,No,Yes,No,Normal
+Camden,75,Other,Urban,Yes,Asthma,Yes,Yes,Yes,Yes,No,Yes,No,No,Yes,Suspected TB
+Phoenix,57,Female,Rural,No,HIV,No,Yes,Yes,Yes,No,No,Yes,No,Yes,Suspected TB
+Tyler,64,Female,Urban,Yes,Hypertension,No,Yes,No,No,Yes,No,No,No,No,Suspected TB
+Easton,27,Female,Suburban,No,Hypertension,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Abnormal
+Jaden,79,Other,Suburban,Yes,Hypertension,No,Yes,No,No,Yes,No,No,No,No,Suspected TB
+Teagan,28,Female,Suburban,No,Diabetes,No,No,No,No,No,No,Yes,No,Yes,Suspected TB
+Finley,27,Female,Urban,No,Hypertension,No,No,No,No,Yes,Yes,No,No,Yes,Suspected TB
+Riley,42,Male,Rural,Yes,Hypertension,Yes,No,Yes,Yes,Yes,No,No,Yes,No,Abnormal
+Everett,73,Male,Urban,Yes,Diabetes,Yes,Yes,Yes,Yes,No,No,No,No,No,Normal
+Beau,79,Male,Suburban,Yes,None,No,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal
+Riley,24,Female,Suburban,No,HIV,No,No,Yes,Yes,Yes,Yes,Yes,No,Yes,Normal
+Dallas,49,Female,Urban,No,Asthma,Yes,No,Yes,Yes,No,Yes,Yes,Yes,No,Suspected TB
+Dale,58,Female,Suburban,Yes,None,Yes,No,No,No,No,No,Yes,No,No,Normal
+Tatum,20,Other,Urban,Yes,Asthma,No,No,Yes,Yes,No,No,Yes,No,Yes,Normal
+Jesse,53,Female,Urban,No,Diabetes,Yes,No,No,No,Yes,No,Yes,Yes,No,Suspected TB
+Kit,43,Female,Rural,Yes,HIV,No,No,Yes,No,No,No,No,Yes,Yes,Suspected TB
+Joey,30,Female,Urban,No,Diabetes,No,Yes,No,Yes,No,No,No,Yes,Yes,Abnormal
+Lennon,63,Other,Rural,No,HIV,No,Yes,No,No,Yes,No,Yes,Yes,No,Abnormal
+Jean,28,Male,Rural,No,Diabetes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Yes,Suspected TB
+Avery,78,Male,Suburban,No,None,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Abnormal
+Grayson,43,Male,Rural,Yes,Hypertension,No,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Normal
+Finley,57,Other,Urban,No,None,Yes,No,No,Yes,No,Yes,No,No,Yes,Suspected TB
+Izzy,62,Female,Suburban,Yes,None,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Normal
+Chase,65,Female,Suburban,No,HIV,No,No,No,No,No,Yes,Yes,No,Yes,Abnormal
+Arden,67,Other,Urban,Yes,HIV,No,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Abnormal
+Beau,29,Male,Urban,Yes,None,Yes,No,Yes,Yes,Yes,No,Yes,Yes,No,Abnormal
+Linden,59,Male,Urban,No,HIV,No,No,Yes,Yes,Yes,Yes,No,No,No,Abnormal
+Jean,79,Male,Urban,No,Hypertension,No,No,Yes,No,No,No,No,Yes,Yes,Abnormal
+Joey,73,Male,Rural,Yes,Hypertension,No,No,No,Yes,Yes,Yes,No,Yes,Yes,Suspected TB
+Zola,72,Male,Urban,No,Diabetes,Yes,No,Yes,No,No,No,No,No,Yes,Suspected TB
+Dana,44,Other,Suburban,Yes,None,Yes,Yes,No,Yes,Yes,No,No,Yes,No,Abnormal
+Valentine,36,Male,Urban,No,None,No,No,No,No,No,Yes,Yes,No,No,Normal
+Case,69,Male,Urban,Yes,HIV,No,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Abnormal
+Logan,57,Other,Rural,Yes,Diabetes,Yes,Yes,Yes,No,Yes,Yes,No,No,Yes,Suspected TB
+Val,22,Other,Urban,No,HIV,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Suspected TB
+Lennox,71,Male,Urban,Yes,Diabetes,No,Yes,Yes,Yes,No,Yes,No,No,No,Abnormal
+Palmer,28,Female,Suburban,No,HIV,No,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Suspected TB
+Shawn,27,Male,Suburban,No,Diabetes,Yes,No,Yes,Yes,Yes,No,No,Yes,No,Suspected TB
+Aubrey,20,Male,Urban,No,None,Yes,No,No,No,Yes,No,Yes,Yes,No,Abnormal
+Skylar,67,Female,Suburban,No,HIV,No,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Abnormal
+Everett,63,Male,Urban,Yes,Diabetes,No,Yes,No,No,No,Yes,No,No,Yes,Normal
+Zola,79,Female,Rural,No,Diabetes,Yes,Yes,Yes,Yes,No,No,No,Yes,No,Abnormal
+Nico,34,Female,Urban,No,HIV,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal
+Dakari,30,Male,Suburban,Yes,Hypertension,No,No,Yes,No,No,No,Yes,Yes,No,Suspected TB
+Grayson,30,Male,Rural,Yes,Hypertension,No,Yes,Yes,Yes,Yes,No,No,Yes,No,Suspected TB
+Emerson,28,Female,Rural,No,Hypertension,No,No,Yes,No,Yes,No,No,No,Yes,Abnormal
+Tyler,59,Other,Suburban,Yes,HIV,No,Yes,Yes,Yes,No,No,No,No,Yes,Abnormal
+Angel,45,Male,Urban,No,HIV,No,No,Yes,Yes,No,No,No,No,No,Suspected TB
+Toby,42,Female,Urban,No,Diabetes,No,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Abnormal
+Eli,37,Other,Urban,Yes,Diabetes,No,No,Yes,No,No,No,Yes,Yes,Yes,Abnormal
+Toby,35,Male,Urban,No,None,No,No,Yes,Yes,No,No,Yes,Yes,No,Normal
+Joey,40,Female,Rural,Yes,Hypertension,No,Yes,No,No,Yes,No,Yes,Yes,Yes,Abnormal
+Devon,28,Female,Suburban,Yes,Asthma,Yes,No,No,No,No,No,No,No,Yes,Suspected TB
+Kieran,37,Other,Rural,No,None,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,Normal
+Reign,24,Other,Suburban,Yes,Asthma,Yes,No,Yes,No,Yes,No,Yes,No,Yes,Normal
+Zola,36,Male,Suburban,No,Hypertension,No,No,No,No,Yes,No,No,No,Yes,Normal
+Glenn,43,Other,Urban,Yes,Hypertension,Yes,Yes,No,No,Yes,No,Yes,No,No,Abnormal
+Harley,46,Female,Urban,Yes,None,Yes,No,Yes,Yes,No,Yes,No,No,Yes,Normal
+Marlow,59,Other,Suburban,Yes,Asthma,Yes,Yes,No,No,Yes,Yes,No,No,Yes,Suspected TB
+Brett,57,Male,Rural,Yes,None,No,No,Yes,Yes,No,No,No,No,Yes,Abnormal
+Adrian,28,Female,Rural,Yes,Asthma,No,Yes,Yes,No,No,Yes,No,Yes,Yes,Normal
+Jordan,29,Female,Rural,Yes,None,Yes,No,No,No,Yes,No,No,Yes,Yes,Suspected TB
+Indy,49,Male,Urban,Yes,Diabetes,No,Yes,No,Yes,No,Yes,Yes,Yes,No,Abnormal
+Spencer,36,Other,Suburban,Yes,HIV,Yes,No,No,No,Yes,Yes,Yes,Yes,No,Suspected TB
+Keegan,35,Female,Rural,Yes,HIV,Yes,Yes,No,Yes,No,No,No,Yes,Yes,Suspected TB
+Cruz,71,Male,Suburban,Yes,Asthma,No,Yes,Yes,Yes,No,No,Yes,No,Yes,Abnormal
+Logan,74,Other,Urban,Yes,Diabetes,Yes,Yes,No,No,Yes,No,Yes,Yes,Yes,Normal
+London,67,Male,Urban,Yes,Hypertension,Yes,Yes,Yes,No,No,No,Yes,Yes,No,Abnormal
+Frankie,35,Male,Urban,No,None,No,No,Yes,No,Yes,Yes,No,No,No,Abnormal
+Addison,43,Female,Rural,No,Asthma,No,Yes,No,Yes,Yes,No,No,Yes,Yes,Normal
+Vesper,20,Male,Suburban,No,HIV,Yes,Yes,No,No,Yes,Yes,No,No,Yes,Abnormal
+Sage,48,Male,Urban,Yes,HIV,Yes,No,No,Yes,Yes,Yes,Yes,Yes,No,Normal
+Rylan,18,Male,Suburban,Yes,HIV,Yes,No,Yes,No,No,No,Yes,Yes,No,Abnormal
+Jordan,50,Female,Urban,No,None,No,No,No,Yes,Yes,Yes,Yes,No,No,Suspected TB
+Monroe,21,Other,Urban,No,Hypertension,No,No,No,Yes,Yes,Yes,Yes,Yes,No,Abnormal
+Val,70,Female,Rural,No,Diabetes,No,Yes,No,No,No,Yes,Yes,No,Yes,Normal
+Linden,28,Male,Rural,No,Hypertension,No,No,No,Yes,Yes,No,No,No,Yes,Normal
+Chase,50,Female,Rural,No,Hypertension,Yes,No,No,No,No,No,Yes,Yes,No,Abnormal
+Tyler,41,Male,Suburban,Yes,Diabetes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Suspected TB
+Lennox,70,Female,Suburban,No,Hypertension,Yes,No,Yes,No,No,No,No,No,Yes,Normal
+Jordan,48,Male,Suburban,Yes,None,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes,Normal
+Blaze,20,Other,Suburban,Yes,None,No,Yes,No,No,Yes,Yes,No,Yes,No,Abnormal
+Jayden,46,Other,Rural,Yes,None,Yes,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Suspected TB
+Hollis,20,Other,Urban,No,Asthma,No,No,No,Yes,No,No,Yes,Yes,Yes,Normal
+Denver,44,Other,Urban,Yes,Hypertension,No,Yes,Yes,Yes,No,No,Yes,Yes,No,Abnormal
+Presley,43,Female,Urban,Yes,Diabetes,Yes,Yes,Yes,No,No,Yes,Yes,No,No,Normal
+Blake,21,Other,Urban,No,Asthma,Yes,Yes,Yes,No,No,No,Yes,Yes,No,Abnormal
+Toby,26,Other,Suburban,No,Hypertension,Yes,No,No,No,No,No,No,Yes,No,Suspected TB
+Ali,19,Female,Urban,No,Diabetes,Yes,Yes,No,No,No,No,No,No,Yes,Suspected TB
+Case,20,Female,Urban,Yes,Diabetes,Yes,Yes,No,No,Yes,Yes,Yes,No,Yes,Abnormal
+Jamie,20,Female,Rural,Yes,Asthma,Yes,No,No,No,Yes,No,No,No,No,Suspected TB
+Peyton,56,Male,Rural,Yes,Diabetes,Yes,Yes,Yes,No,Yes,No,Yes,Yes,No,Normal
+Reagan,33,Female,Rural,Yes,Hypertension,No,No,No,No,No,No,Yes,No,Yes,Abnormal
+Adrian,30,Other,Urban,Yes,HIV,No,No,No,No,Yes,Yes,No,Yes,No,Abnormal
+Tyler,38,Female,Rural,No,None,No,No,Yes,No,Yes,Yes,No,No,Yes,Normal
+Emery,24,Female,Urban,Yes,Diabetes,Yes,Yes,No,Yes,No,No,Yes,No,Yes,Abnormal
+Taylor,78,Male,Rural,Yes,None,Yes,No,No,No,No,No,No,Yes,No,Abnormal
+Quinn,67,Female,Urban,No,HIV,Yes,No,No,Yes,No,Yes,Yes,No,No,Abnormal
+Hollis,53,Other,Rural,No,Asthma,No,No,No,Yes,Yes,Yes,Yes,Yes,No,Normal
+Linden,23,Other,Rural,Yes,Diabetes,No,No,Yes,No,Yes,Yes,Yes,No,No,Abnormal
+Emerson,66,Other,Suburban,Yes,Hypertension,Yes,No,Yes,No,Yes,Yes,No,No,No,Suspected TB
+Val,31,Male,Rural,No,Hypertension,Yes,No,Yes,No,Yes,No,Yes,No,No,Normal
+Blair,21,Male,Urban,Yes,Diabetes,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Normal
+Adrian,35,Other,Suburban,No,Diabetes,Yes,No,Yes,Yes,Yes,No,No,Yes,Yes,Abnormal
+Skyler,54,Other,Suburban,Yes,Diabetes,No,No,Yes,Yes,Yes,Yes,No,No,No,Normal
+Ryan,32,Other,Rural,Yes,Hypertension,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Yes,Abnormal
+Remy,66,Male,Urban,No,None,Yes,No,Yes,No,No,Yes,Yes,Yes,Yes,Abnormal
+Cruz,60,Female,Suburban,Yes,Asthma,No,Yes,Yes,No,Yes,No,Yes,No,Yes,Abnormal
+Eden,35,Other,Urban,No,Hypertension,Yes,No,Yes,No,No,No,Yes,No,Yes,Abnormal
+Dakota,29,Male,Rural,Yes,None,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,Suspected TB
+Jordan,49,Male,Urban,Yes,None,Yes,No,No,No,Yes,No,Yes,No,No,Suspected TB
+Kasey,42,Other,Rural,No,Diabetes,Yes,No,Yes,No,No,No,Yes,Yes,Yes,Suspected TB
+Ali,30,Other,Urban,No,Diabetes,Yes,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Suspected TB
+Brooklyn,18,Female,Urban,Yes,None,Yes,Yes,No,No,No,Yes,Yes,No,No,Suspected TB
+Kit,28,Male,Urban,No,Diabetes,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Suspected TB
+Noah,75,Female,Rural,Yes,Diabetes,No,Yes,Yes,No,No,No,Yes,No,No,Normal
+Riley,51,Male,Rural,Yes,Diabetes,No,Yes,No,No,No,Yes,Yes,Yes,Yes,Abnormal
+Kyrie,46,Other,Suburban,Yes,HIV,No,Yes,Yes,Yes,No,Yes,Yes,No,No,Suspected TB
+Wynn,24,Male,Rural,Yes,HIV,Yes,No,Yes,No,No,Yes,No,No,No,Abnormal
+Emerson,77,Other,Rural,Yes,Diabetes,No,Yes,Yes,No,No,Yes,No,No,No,Abnormal
+Cameron,38,Female,Suburban,Yes,Hypertension,Yes,Yes,No,No,Yes,Yes,Yes,Yes,No,Normal
+Lennon,28,Female,Rural,No,Hypertension,Yes,Yes,Yes,No,Yes,Yes,No,No,No,Suspected TB
+Drew,47,Other,Urban,Yes,Asthma,Yes,Yes,No,Yes,Yes,No,Yes,Yes,No,Suspected TB
+Skyler,19,Other,Urban,Yes,None,No,No,No,Yes,Yes,No,Yes,No,No,Abnormal
+Aubrey,79,Female,Urban,No,None,No,Yes,No,Yes,No,No,Yes,Yes,Yes,Abnormal
+Val,33,Male,Urban,No,HIV,Yes,Yes,No,Yes,No,No,Yes,Yes,No,Suspected TB
+Gentry,19,Other,Urban,No,Hypertension,Yes,No,No,No,Yes,Yes,Yes,Yes,Yes,Abnormal
+London,79,Male,Rural,Yes,Hypertension,Yes,No,Yes,Yes,Yes,No,Yes,Yes,No,Abnormal
+Rowan,36,Other,Urban,No,HIV,No,Yes,No,Yes,No,No,No,No,Yes,Normal
+Perry,62,Female,Rural,Yes,None,Yes,No,No,Yes,Yes,Yes,No,Yes,No,Abnormal
+Daryl,76,Female,Urban,Yes,Asthma,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,Abnormal
+Valentine,28,Other,Rural,Yes,None,Yes,Yes,No,Yes,No,No,No,Yes,No,Normal
+Hunter,45,Female,Rural,No,HIV,Yes,No,No,No,Yes,No,No,Yes,No,Abnormal
+Sol,64,Male,Urban,Yes,Hypertension,Yes,Yes,No,No,No,No,No,No,Yes,Normal
+Beau,20,Female,Rural,No,Diabetes,Yes,No,Yes,Yes,No,Yes,No,Yes,No,Suspected TB
+Rylan,24,Male,Suburban,Yes,None,Yes,No,Yes,Yes,Yes,Yes,No,No,No,Abnormal
+Indigo,52,Other,Rural,No,HIV,No,Yes,No,Yes,Yes,No,Yes,Yes,No,Suspected TB
+Darian,34,Male,Suburban,No,Hypertension,No,No,Yes,No,No,No,Yes,Yes,No,Abnormal
+Zion,40,Female,Rural,No,HIV,No,No,Yes,No,Yes,No,No,Yes,No,Abnormal
+Monroe,49,Female,Suburban,No,Diabetes,No,No,Yes,Yes,No,No,Yes,No,Yes,Abnormal
+Dallas,18,Other,Suburban,No,Diabetes,No,Yes,No,Yes,No,Yes,Yes,Yes,No,Suspected TB
+Karter,63,Female,Urban,No,HIV,Yes,No,Yes,Yes,Yes,Yes,No,No,No,Abnormal
+Harley,73,Female,Suburban,No,Hypertension,No,No,No,Yes,Yes,No,Yes,Yes,Yes,Normal
+Easton,38,Other,Rural,No,Asthma,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Normal
+Hayden,41,Other,Urban,Yes,Hypertension,No,No,Yes,No,Yes,Yes,No,Yes,No,Abnormal
+Austen,69,Male,Urban,Yes,Hypertension,Yes,No,Yes,No,No,Yes,No,No,No,Suspected TB
+Ashton,32,Other,Rural,Yes,HIV,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Suspected TB
+Charlie,21,Female,Suburban,Yes,Hypertension,Yes,Yes,Yes,No,No,No,No,No,Yes,Suspected TB
+Dallas,66,Male,Rural,No,Asthma,No,Yes,No,No,No,Yes,No,Yes,No,Normal
+Phoenix,57,Male,Rural,No,Hypertension,No,No,Yes,No,No,No,Yes,Yes,Yes,Suspected TB
+Eden,74,Female,Urban,Yes,None,Yes,No,Yes,No,Yes,No,Yes,No,No,Normal
+Genesis,22,Female,Rural,Yes,None,No,No,Yes,Yes,No,No,No,No,Yes,Suspected TB
+Case,19,Male,Suburban,Yes,Diabetes,Yes,No,No,No,No,Yes,No,No,No,Normal
+Izzy,27,Other,Urban,Yes,Asthma,No,No,Yes,No,Yes,No,Yes,No,Yes,Abnormal
+Camden,47,Other,Urban,Yes,Diabetes,Yes,No,No,No,No,Yes,No,No,No,Abnormal
+Devon,28,Female,Rural,Yes,Diabetes,No,No,Yes,No,No,Yes,Yes,No,Yes,Suspected TB
+Tatum,62,Female,Urban,Yes,Diabetes,No,Yes,No,No,No,No,Yes,No,No,Abnormal
+Taylor,39,Female,Urban,Yes,Hypertension,Yes,Yes,Yes,No,No,No,Yes,No,No,Suspected TB
+Hunter,62,Other,Urban,Yes,Hypertension,No,Yes,Yes,No,Yes,No,Yes,Yes,Yes,Suspected TB
+Bailey,34,Male,Suburban,No,HIV,Yes,No,Yes,Yes,No,Yes,Yes,No,No,Abnormal
+Sawyer,36,Other,Urban,Yes,None,No,Yes,Yes,Yes,No,Yes,Yes,No,No,Suspected TB
+Casey,60,Female,Rural,No,Diabetes,Yes,Yes,No,Yes,Yes,Yes,No,No,No,Normal
+Noah,64,Female,Urban,Yes,None,No,Yes,No,No,Yes,No,Yes,Yes,No,Suspected TB
+London,61,Other,Urban,No,HIV,Yes,No,Yes,Yes,No,Yes,No,Yes,Yes,Normal
+Monroe,52,Other,Suburban,Yes,None,Yes,Yes,No,Yes,No,Yes,No,Yes,Yes,Normal
+Ellis,35,Male,Rural,Yes,Diabetes,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Yes,Normal
+Paris,55,Female,Rural,No,Diabetes,No,No,No,No,No,Yes,Yes,Yes,No,Normal
+Sasha,26,Male,Suburban,No,HIV,No,No,No,Yes,Yes,Yes,No,No,Yes,Normal
+Lyric,35,Female,Urban,Yes,None,No,Yes,No,No,Yes,Yes,Yes,No,No,Suspected TB
+Blair,59,Female,Rural,Yes,Diabetes,No,Yes,No,No,No,Yes,No,No,Yes,Suspected TB
+Zion,62,Female,Suburban,Yes,Diabetes,Yes,No,No,Yes,No,No,No,No,Yes,Normal
+Valentine,45,Other,Urban,Yes,None,Yes,Yes,Yes,No,No,No,No,Yes,Yes,Abnormal
+Alex,23,Female,Suburban,Yes,HIV,Yes,No,Yes,Yes,No,Yes,Yes,No,No,Suspected TB
+Sam,22,Other,Urban,No,Asthma,No,No,Yes,Yes,No,Yes,Yes,Yes,Yes,Normal
+Tory,50,Other,Suburban,No,HIV,Yes,No,Yes,No,No,Yes,Yes,Yes,Yes,Suspected TB
+Teagan,68,Male,Urban,Yes,None,Yes,No,No,No,No,Yes,Yes,No,No,Abnormal
+Morgan,77,Male,Suburban,Yes,Hypertension,No,No,No,Yes,Yes,Yes,Yes,Yes,No,Suspected TB
+Dana,52,Male,Urban,No,None,Yes,No,Yes,Yes,No,No,Yes,No,Yes,Abnormal
+Sage,66,Female,Urban,Yes,None,Yes,No,Yes,Yes,No,Yes,No,Yes,Yes,Suspected TB
+Gale,39,Male,Urban,No,None,Yes,Yes,No,Yes,No,No,No,No,No,Normal
+Robin,64,Female,Rural,Yes,Hypertension,Yes,No,Yes,No,No,Yes,Yes,No,Yes,Normal
+Kai,25,Female,Urban,Yes,None,No,Yes,No,No,No,Yes,No,No,Yes,Suspected TB
+Skylar,62,Other,Suburban,No,None,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Normal
+Toby,46,Male,Urban,Yes,Hypertension,Yes,Yes,Yes,Yes,No,No,No,No,No,Suspected TB
+Arden,41,Female,Urban,Yes,Hypertension,Yes,No,No,No,No,Yes,No,No,Yes,Suspected TB
+Jayden,21,Female,Urban,Yes,HIV,Yes,No,No,Yes,No,Yes,Yes,Yes,No,Abnormal
+Frankie,53,Female,Rural,No,Asthma,No,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Normal
+Taylor,58,Other,Rural,Yes,Hypertension,No,No,Yes,No,Yes,Yes,Yes,No,No,Abnormal
+True,59,Female,Suburban,Yes,HIV,Yes,Yes,No,Yes,No,Yes,No,Yes,Yes,Normal
+Blair,59,Female,Suburban,Yes,Diabetes,No,Yes,Yes,Yes,No,No,Yes,No,Yes,Abnormal
+Zola,28,Female,Suburban,Yes,Hypertension,No,No,No,Yes,No,Yes,Yes,Yes,Yes,Abnormal
+Dominique,35,Other,Suburban,Yes,HIV,No,Yes,No,No,Yes,Yes,Yes,Yes,No,Abnormal
+Teagan,33,Male,Urban,Yes,Diabetes,Yes,Yes,Yes,No,Yes,No,Yes,No,No,Abnormal
+Daryl,65,Other,Rural,Yes,Diabetes,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Yes,Abnormal
+Dakota,69,Female,Suburban,No,Hypertension,No,Yes,Yes,No,No,Yes,No,No,No,Suspected TB
+Storm,18,Female,Suburban,Yes,HIV,No,No,Yes,Yes,Yes,No,Yes,Yes,Yes,Abnormal
+Blake,56,Other,Rural,No,Asthma,Yes,No,Yes,No,Yes,Yes,No,No,Yes,Suspected TB
+Tyler,31,Female,Urban,Yes,Hypertension,Yes,No,Yes,Yes,Yes,No,No,Yes,No,Abnormal
+Joey,60,Male,Rural,Yes,Hypertension,No,Yes,No,No,No,Yes,Yes,No,Yes,Normal
+Keegan,67,Male,Suburban,No,Diabetes,No,No,No,No,Yes,Yes,Yes,Yes,No,Normal
+Indy,71,Female,Suburban,No,Diabetes,No,No,No,No,No,No,No,Yes,No,Abnormal
+Tennessee,27,Female,Urban,No,HIV,No,No,No,No,Yes,Yes,No,No,Yes,Abnormal
+Toby,72,Female,Rural,No,Diabetes,No,No,No,No,No,No,No,No,No,Suspected TB
+Sterling,36,Other,Urban,No,None,Yes,Yes,No,Yes,No,No,Yes,Yes,No,Abnormal
+Devon,55,Female,Suburban,Yes,HIV,Yes,No,No,No,Yes,Yes,Yes,No,No,Normal
+Palmer,42,Female,Rural,Yes,Hypertension,No,No,Yes,No,Yes,Yes,No,Yes,No,Normal
+Justice,46,Male,Rural,No,Asthma,No,Yes,No,Yes,No,Yes,Yes,No,Yes,Normal
+Austen,42,Other,Suburban,Yes,Hypertension,No,Yes,No,No,Yes,No,No,Yes,Yes,Abnormal
+Eden,51,Female,Urban,No,Asthma,Yes,Yes,Yes,Yes,No,Yes,No,Yes,No,Normal
+Quincy,79,Male,Urban,No,Asthma,Yes,No,No,Yes,No,Yes,No,Yes,Yes,Normal
+Rylan,70,Other,Urban,Yes,Hypertension,No,Yes,Yes,No,Yes,Yes,No,No,No,Normal
+Oaklyn,77,Male,Urban,No,Diabetes,No,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Suspected TB
+Kasey,25,Female,Urban,Yes,Diabetes,Yes,Yes,No,Yes,No,Yes,No,Yes,No,Normal
+Skylar,76,Female,Rural,Yes,HIV,Yes,No,No,Yes,No,No,No,No,Yes,Normal
+Chris,67,Male,Rural,Yes,Asthma,No,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,Normal
+Denver,20,Other,Rural,Yes,HIV,Yes,Yes,No,No,Yes,No,Yes,Yes,Yes,Suspected TB
+River,39,Other,Urban,No,Diabetes,No,No,Yes,Yes,Yes,No,No,No,No,Normal
+Tatum,39,Female,Rural,Yes,HIV,Yes,No,No,No,No,Yes,Yes,Yes,No,Abnormal
+Harley,18,Male,Suburban,Yes,Hypertension,Yes,Yes,No,No,Yes,No,Yes,No,No,Abnormal
+Luca,68,Male,Urban,No,HIV,Yes,Yes,Yes,No,Yes,No,No,No,Yes,Abnormal
+Zola,29,Other,Suburban,Yes,Asthma,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Abnormal
+Arden,48,Other,Rural,No,HIV,Yes,No,Yes,No,Yes,No,No,No,No,Normal
+Emerson,26,Female,Urban,Yes,Asthma,Yes,Yes,No,No,No,No,No,No,No,Normal
+Jayden,61,Other,Urban,No,Asthma,Yes,No,Yes,No,Yes,No,No,No,Yes,Abnormal
+Karter,51,Other,Suburban,No,Hypertension,Yes,Yes,Yes,No,No,No,Yes,Yes,No,Suspected TB
+Jean,52,Male,Urban,Yes,Asthma,No,Yes,No,Yes,Yes,Yes,No,Yes,No,Abnormal
+Teagan,73,Female,Rural,Yes,Diabetes,Yes,Yes,No,Yes,No,Yes,No,No,No,Suspected TB
+Izzy,32,Other,Suburban,Yes,Diabetes,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Yes,Suspected TB
+Kaiya,39,Female,Suburban,No,HIV,No,No,No,Yes,Yes,Yes,No,No,Yes,Suspected TB
+Kit,63,Male,Urban,Yes,None,Yes,No,No,Yes,No,Yes,No,No,No,Suspected TB
+Rylan,75,Other,Urban,Yes,Diabetes,Yes,No,No,No,Yes,No,No,Yes,No,Normal
+Hollis,30,Female,Urban,Yes,Diabetes,No,No,Yes,No,No,Yes,Yes,Yes,No,Normal
+Kyle,62,Other,Urban,Yes,Diabetes,No,Yes,No,Yes,No,No,No,Yes,No,Abnormal
+Sonny,51,Female,Suburban,Yes,Asthma,Yes,No,Yes,Yes,Yes,Yes,No,No,No,Abnormal
+Skyler,56,Other,Urban,No,Hypertension,Yes,No,Yes,No,No,Yes,No,Yes,No,Abnormal
+Reese,19,Female,Urban,No,None,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,Normal
+Everett,53,Male,Rural,No,Asthma,Yes,No,Yes,No,Yes,Yes,No,Yes,Yes,Normal
+Avery,34,Other,Rural,No,None,Yes,Yes,No,No,No,Yes,Yes,No,Yes,Abnormal
+Phoenix,77,Male,Suburban,Yes,None,No,Yes,No,No,No,No,Yes,No,No,Abnormal
+Jamie,66,Female,Suburban,No,Asthma,No,Yes,Yes,No,No,Yes,No,No,No,Abnormal
+Lyric,23,Female,Urban,Yes,Diabetes,Yes,Yes,No,No,Yes,Yes,No,No,No,Normal
+Jordan,60,Male,Rural,Yes,Asthma,Yes,Yes,No,Yes,Yes,No,No,No,Yes,Normal
+Dominique,79,Female,Rural,Yes,Asthma,Yes,Yes,No,Yes,No,Yes,Yes,Yes,Yes,Normal
+Terry,67,Male,Rural,Yes,HIV,No,No,No,No,No,No,Yes,No,No,Normal
+Monroe,69,Female,Suburban,Yes,Hypertension,No,Yes,Yes,Yes,No,No,No,Yes,No,Suspected TB
+Sydney,39,Other,Urban,Yes,None,No,Yes,No,No,Yes,No,Yes,Yes,No,Suspected TB
+Gale,75,Male,Urban,Yes,Diabetes,Yes,Yes,No,No,No,No,No,No,Yes,Normal
+Arden,34,Male,Suburban,No,Diabetes,Yes,Yes,Yes,No,Yes,Yes,No,No,No,Abnormal
+Tennessee,47,Male,Urban,Yes,Asthma,No,No,No,Yes,Yes,No,No,Yes,Yes,Normal
+Zaire,58,Male,Suburban,No,Hypertension,No,No,Yes,No,No,Yes,No,No,No,Suspected TB
+Harper,19,Female,Suburban,Yes,Diabetes,Yes,Yes,Yes,Yes,No,No,No,No,No,Abnormal
+Dominique,75,Other,Urban,No,None,No,No,No,Yes,No,No,Yes,Yes,No,Abnormal
+Kaiya,63,Female,Suburban,Yes,Asthma,No,No,No,No,Yes,Yes,Yes,No,No,Abnormal
+Jordan,59,Other,Suburban,No,HIV,Yes,Yes,No,Yes,No,No,No,No,Yes,Abnormal
+Devon,27,Male,Rural,No,Asthma,No,Yes,No,Yes,Yes,Yes,No,No,No,Normal
+Jordan,25,Male,Suburban,No,HIV,Yes,No,No,Yes,No,No,No,No,No,Normal
+Mason,74,Female,Urban,No,Diabetes,Yes,No,No,No,No,No,No,No,Yes,Suspected TB
+Lark,38,Female,Urban,Yes,Hypertension,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,Normal
+Mason,63,Male,Suburban,Yes,Asthma,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Normal
+Logan,21,Female,Urban,Yes,HIV,Yes,Yes,Yes,No,No,No,Yes,No,Yes,Abnormal
+Bailey,48,Male,Urban,Yes,Hypertension,Yes,Yes,No,No,No,No,No,Yes,No,Suspected TB
+August,30,Female,Urban,No,Hypertension,No,No,No,No,Yes,No,Yes,Yes,No,Suspected TB
+Reese,60,Female,Urban,No,Hypertension,No,Yes,Yes,No,No,No,Yes,Yes,No,Normal
+Leslie,33,Female,Rural,No,Diabetes,No,Yes,Yes,Yes,Yes,No,Yes,No,No,Abnormal
+Jordan,26,Female,Suburban,No,HIV,Yes,No,Yes,No,Yes,No,Yes,No,No,Abnormal
+Jesse,20,Other,Suburban,No,HIV,Yes,No,No,Yes,Yes,Yes,No,No,No,Suspected TB
+Rylan,65,Male,Rural,No,Asthma,Yes,No,No,No,No,Yes,Yes,Yes,No,Abnormal
+Blake,57,Male,Urban,Yes,HIV,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Yes,Normal
+Joey,65,Male,Rural,No,Hypertension,No,Yes,Yes,No,Yes,No,No,Yes,Yes,Normal
+Taylor,25,Male,Rural,No,HIV,No,Yes,No,No,No,Yes,Yes,Yes,Yes,Suspected TB
+Hunter,69,Male,Urban,No,None,No,Yes,No,Yes,No,No,No,Yes,No,Suspected TB
+Kasey,61,Male,Rural,No,None,No,Yes,Yes,No,No,No,Yes,Yes,Yes,Normal
+Marley,61,Female,Rural,No,Diabetes,No,No,Yes,Yes,Yes,No,No,No,Yes,Abnormal
+Phoenix,18,Other,Urban,No,HIV,Yes,Yes,No,Yes,No,No,No,Yes,No,Suspected TB
+West,41,Other,Urban,No,None,Yes,No,Yes,No,No,No,No,No,Yes,Suspected TB
+Toby,74,Male,Rural,Yes,Asthma,Yes,No,No,No,Yes,No,Yes,Yes,No,Suspected TB
+Dallas,78,Female,Suburban,Yes,Asthma,No,Yes,No,Yes,Yes,No,No,Yes,No,Suspected TB
+Ellis,48,Male,Urban,No,Asthma,No,Yes,No,Yes,Yes,Yes,Yes,Yes,No,Normal
+Oaklyn,68,Other,Urban,Yes,None,No,Yes,No,Yes,No,Yes,No,No,Yes,Suspected TB
+Kendall,21,Other,Urban,Yes,Diabetes,No,Yes,Yes,No,Yes,No,No,Yes,Yes,Normal
+Cassidy,51,Female,Rural,No,None,No,No,No,Yes,No,Yes,No,Yes,Yes,Normal
+Hollis,56,Female,Suburban,No,Diabetes,No,No,No,Yes,Yes,No,Yes,Yes,No,Abnormal
+Phoenix,34,Female,Urban,Yes,Diabetes,Yes,Yes,No,Yes,No,No,Yes,No,Yes,Abnormal
+Marlow,34,Other,Urban,No,None,Yes,No,Yes,Yes,No,Yes,Yes,No,Yes,Suspected TB
+Palmer,69,Female,Rural,No,HIV,Yes,No,No,No,No,No,Yes,Yes,Yes,Suspected TB
+Wynn,76,Male,Rural,No,Hypertension,Yes,No,No,Yes,Yes,Yes,No,Yes,No,Normal
+Rory,53,Male,Suburban,Yes,HIV,No,No,No,Yes,Yes,Yes,Yes,No,No,Suspected TB
+Zola,54,Female,Suburban,No,Asthma,Yes,No,No,No,No,Yes,No,Yes,Yes,Suspected TB
+London,72,Other,Rural,No,Asthma,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Normal
+Marlow,50,Other,Rural,Yes,HIV,No,Yes,Yes,No,No,Yes,No,Yes,No,Abnormal
+Kasey,61,Female,Rural,No,Diabetes,Yes,No,No,No,No,No,No,Yes,Yes,Normal
+Marlow,60,Male,Suburban,No,Hypertension,Yes,No,No,No,No,No,Yes,No,Yes,Suspected TB
+Toni,53,Other,Urban,Yes,Hypertension,Yes,No,Yes,No,Yes,No,No,Yes,Yes,Suspected TB
+Angel,53,Female,Urban,No,None,No,No,No,No,No,No,Yes,No,Yes,Suspected TB
+Brooklyn,46,Male,Urban,Yes,Asthma,No,No,Yes,No,Yes,Yes,No,No,No,Suspected TB
+Perry,49,Male,Suburban,No,None,Yes,No,No,Yes,Yes,No,Yes,Yes,No,Suspected TB
+West,23,Female,Urban,No,None,No,No,No,No,No,Yes,Yes,No,No,Normal
+Noah,55,Female,Urban,Yes,None,Yes,Yes,No,No,No,No,Yes,No,Yes,Abnormal
+Kit,44,Female,Rural,No,HIV,No,Yes,Yes,Yes,No,Yes,No,Yes,Yes,Suspected TB
+Reagan,75,Other,Urban,Yes,HIV,No,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Suspected TB
+Jay,31,Other,Suburban,Yes,Asthma,No,Yes,No,No,No,No,No,Yes,No,Abnormal
+Harlow,49,Male,Urban,No,Asthma,Yes,Yes,No,No,Yes,No,No,Yes,Yes,Abnormal
+Joey,29,Female,Urban,Yes,Hypertension,Yes,No,No,Yes,Yes,No,Yes,Yes,No,Normal
+Tegan,54,Female,Suburban,Yes,None,Yes,No,No,Yes,No,No,No,Yes,No,Abnormal
+Addison,20,Female,Rural,No,Diabetes,Yes,No,No,No,Yes,Yes,No,No,Yes,Abnormal
+Harley,20,Other,Rural,No,Asthma,Yes,No,Yes,No,Yes,Yes,Yes,Yes,Yes,Abnormal
+Taylor,35,Female,Suburban,No,Diabetes,Yes,No,No,Yes,Yes,Yes,Yes,Yes,No,Suspected TB
+Angel,28,Other,Rural,Yes,None,No,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Suspected TB
+Cameron,74,Female,Rural,No,Diabetes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,Suspected TB
+Ali,45,Male,Rural,Yes,HIV,Yes,No,Yes,No,Yes,Yes,No,No,Yes,Abnormal
+Kyrie,72,Female,Urban,Yes,Asthma,No,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Normal
+Blake,24,Other,Rural,No,Diabetes,Yes,No,No,No,Yes,No,Yes,Yes,Yes,Suspected TB
+Parker,19,Female,Urban,No,None,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Normal
+Arden,29,Female,Urban,Yes,None,Yes,No,No,No,No,Yes,No,No,Yes,Normal
+Dallas,75,Male,Rural,Yes,Diabetes,Yes,No,Yes,Yes,No,No,No,No,Yes,Suspected TB
+London,59,Male,Rural,No,Diabetes,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,Normal
+Vesper,31,Male,Suburban,No,Diabetes,Yes,Yes,No,No,Yes,Yes,No,No,No,Suspected TB
+Mason,63,Male,Rural,Yes,None,Yes,Yes,No,Yes,Yes,No,No,Yes,No,Normal
+Hunter,24,Male,Rural,Yes,Hypertension,No,Yes,No,Yes,Yes,Yes,No,No,No,Abnormal
+Darian,78,Male,Rural,Yes,HIV,Yes,Yes,No,Yes,Yes,No,No,Yes,No,Abnormal
+Sydney,61,Other,Suburban,Yes,Diabetes,No,Yes,No,Yes,Yes,No,Yes,Yes,Yes,Normal
+Lennox,65,Other,Urban,Yes,Asthma,No,Yes,No,Yes,Yes,No,Yes,No,No,Suspected TB
+Bailey,21,Female,Suburban,Yes,HIV,Yes,No,No,No,Yes,Yes,No,No,No,Normal
+Jordan,37,Female,Suburban,Yes,Asthma,No,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Normal
+Skyler,76,Female,Suburban,Yes,HIV,No,No,No,Yes,No,No,Yes,No,No,Abnormal
+Denver,73,Female,Urban,No,HIV,Yes,No,No,Yes,No,Yes,Yes,Yes,No,Normal
+Sloan,19,Other,Rural,Yes,Diabetes,Yes,Yes,No,No,No,No,Yes,Yes,No,Normal
+Zaire,51,Female,Urban,No,Asthma,No,Yes,No,No,No,Yes,No,No,Yes,Normal
+London,71,Other,Suburban,No,Diabetes,No,Yes,Yes,No,No,No,No,No,No,Suspected TB
+Adrian,30,Female,Urban,Yes,HIV,No,Yes,Yes,Yes,No,Yes,No,No,No,Suspected TB
+Nova,30,Female,Rural,Yes,HIV,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Suspected TB
+Lennox,65,Female,Rural,Yes,None,No,No,Yes,No,No,No,No,Yes,Yes,Suspected TB
+Gentry,51,Female,Rural,No,Diabetes,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Yes,Normal
+Zion,65,Other,Urban,No,Hypertension,Yes,No,No,Yes,No,Yes,Yes,Yes,Yes,Suspected TB
+Taylor,52,Male,Urban,Yes,Hypertension,Yes,No,Yes,No,No,Yes,No,Yes,No,Abnormal
+Justice,45,Other,Urban,Yes,HIV,Yes,Yes,No,No,No,Yes,No,Yes,No,Suspected TB
+Nova,21,Female,Suburban,Yes,HIV,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Normal
+Gale,21,Female,Suburban,Yes,None,No,Yes,No,No,No,Yes,No,No,Yes,Suspected TB
+Izzy,74,Female,Urban,No,None,Yes,Yes,Yes,Yes,No,No,No,Yes,Yes,Normal
+Teagan,71,Female,Urban,No,HIV,No,No,Yes,No,No,No,Yes,Yes,Yes,Abnormal
+Kit,29,Male,Urban,Yes,HIV,Yes,Yes,Yes,No,No,Yes,No,No,Yes,Abnormal
+Kaiya,79,Other,Rural,No,HIV,Yes,Yes,No,Yes,Yes,No,No,No,No,Abnormal
+Gale,60,Other,Suburban,Yes,Asthma,No,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Abnormal
+Jesse,63,Male,Urban,No,Hypertension,No,No,No,No,No,Yes,No,No,No,Abnormal
+Micah,47,Other,Rural,Yes,Diabetes,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Suspected TB
+Dorian,70,Male,Suburban,Yes,None,No,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Suspected TB
+Cassidy,42,Other,Suburban,No,None,No,Yes,No,Yes,No,No,No,Yes,Yes,Abnormal
+Noah,55,Male,Rural,No,Diabetes,No,No,Yes,Yes,Yes,Yes,No,Yes,No,Suspected TB
+Sam,64,Other,Rural,No,Hypertension,No,No,Yes,No,Yes,Yes,Yes,Yes,Yes,Abnormal
+Lark,78,Female,Suburban,Yes,Diabetes,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Yes,Abnormal
+August,26,Other,Urban,Yes,HIV,Yes,No,No,No,No,Yes,Yes,Yes,No,Suspected TB
+Genesis,21,Female,Suburban,Yes,None,Yes,Yes,No,No,No,Yes,No,No,No,Normal
+Shawn,77,Female,Suburban,Yes,HIV,Yes,Yes,No,Yes,No,Yes,No,Yes,No,Abnormal
+Shawn,46,Other,Rural,No,Hypertension,No,Yes,No,No,No,No,Yes,Yes,Yes,Suspected TB
+Drew,31,Female,Suburban,No,None,Yes,Yes,Yes,Yes,No,Yes,No,No,Yes,Normal
+Toby,53,Other,Urban,Yes,Diabetes,Yes,No,No,Yes,Yes,No,Yes,Yes,No,Abnormal
+Mason,20,Male,Rural,No,Hypertension,Yes,No,Yes,Yes,Yes,Yes,Yes,No,No,Abnormal
+Taylor,67,Male,Suburban,Yes,Hypertension,No,No,No,Yes,Yes,Yes,Yes,No,No,Suspected TB
+Skylar,58,Other,Suburban,Yes,None,Yes,Yes,Yes,No,No,No,Yes,Yes,Yes,Abnormal
+Joey,30,Male,Urban,Yes,Diabetes,Yes,No,Yes,No,Yes,No,Yes,Yes,No,Suspected TB
+Taylor,76,Other,Urban,No,Diabetes,Yes,No,Yes,Yes,No,No,Yes,Yes,Yes,Suspected TB
+Genesis,78,Other,Rural,No,HIV,Yes,No,Yes,No,No,Yes,No,Yes,No,Abnormal
+Toby,49,Female,Suburban,Yes,None,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,Normal
+Perry,70,Other,Rural,Yes,Hypertension,Yes,Yes,No,No,No,Yes,No,Yes,No,Normal
+Finley,77,Male,Urban,Yes,HIV,No,No,No,No,Yes,No,No,Yes,Yes,Abnormal
+Cruz,40,Male,Urban,Yes,Hypertension,No,No,Yes,No,No,No,No,Yes,No,Suspected TB
+Addison,70,Female,Rural,No,None,Yes,Yes,No,No,Yes,No,Yes,No,No,Normal
+Peyton,29,Other,Suburban,Yes,None,No,No,Yes,No,Yes,No,Yes,No,No,Normal
+Tatum,72,Other,Suburban,Yes,None,Yes,Yes,Yes,No,No,Yes,No,No,Yes,Abnormal
+Wynn,43,Female,Suburban,Yes,Asthma,No,Yes,No,Yes,No,No,No,Yes,No,Normal
+Sasha,76,Other,Urban,Yes,HIV,No,No,Yes,No,No,No,No,Yes,No,Abnormal
+Maddox,66,Female,Suburban,Yes,Asthma,No,No,No,No,No,Yes,Yes,No,No,Suspected TB
+Zane,31,Male,Urban,No,Asthma,Yes,No,No,No,Yes,Yes,No,Yes,Yes,Normal
+Drew,26,Female,Urban,No,Hypertension,No,Yes,Yes,Yes,Yes,No,Yes,No,No,Abnormal
+Marley,22,Other,Suburban,No,Asthma,No,Yes,Yes,No,Yes,Yes,No,No,Yes,Abnormal
+Devon,37,Female,Suburban,Yes,HIV,Yes,Yes,Yes,Yes,Yes,No,No,No,No,Normal
+Blaze,31,Other,Suburban,No,Asthma,No,Yes,No,No,Yes,Yes,Yes,No,Yes,Abnormal
+Sam,77,Male,Urban,Yes,Hypertension,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Normal
+Reign,67,Male,Rural,No,Diabetes,No,No,Yes,Yes,No,No,No,Yes,Yes,Suspected TB
+Kelly,43,Female,Urban,No,Asthma,Yes,Yes,No,No,No,Yes,Yes,No,Yes,Suspected TB
+River,28,Male,Suburban,No,Asthma,Yes,Yes,No,No,Yes,No,No,Yes,No,Normal
+Logan,33,Other,Suburban,No,Hypertension,No,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Suspected TB
+Sterling,74,Female,Urban,Yes,Diabetes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal
+Vesper,54,Other,Urban,No,Asthma,Yes,No,Yes,No,Yes,No,No,No,No,Suspected TB
+Nova,46,Female,Suburban,Yes,Diabetes,No,Yes,No,No,Yes,No,Yes,Yes,No,Normal
+Kai,60,Male,Urban,No,Asthma,No,No,Yes,No,No,Yes,Yes,No,Yes,Suspected TB
+Easton,31,Female,Suburban,No,Hypertension,No,Yes,No,No,Yes,No,Yes,No,No,Normal
+Remington,57,Other,Rural,No,HIV,Yes,No,Yes,No,Yes,No,Yes,Yes,No,Normal
+Genesis,33,Female,Urban,Yes,HIV,No,No,Yes,Yes,Yes,Yes,Yes,No,No,Suspected TB
+Charlie,71,Female,Rural,Yes,HIV,Yes,Yes,No,No,No,No,Yes,Yes,Yes,Normal
+Lennon,25,Male,Suburban,No,None,Yes,Yes,No,No,Yes,No,No,Yes,Yes,Abnormal
+Reese,56,Other,Rural,Yes,HIV,Yes,Yes,No,No,Yes,No,Yes,Yes,Yes,Normal
+Storm,24,Male,Suburban,Yes,Diabetes,Yes,No,Yes,No,Yes,No,No,Yes,Yes,Abnormal
+Remy,29,Other,Rural,No,Diabetes,Yes,Yes,Yes,No,No,No,Yes,No,Yes,Normal
+Emery,38,Male,Urban,No,Asthma,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,Normal
+Keegan,65,Female,Urban,Yes,Asthma,No,No,Yes,No,No,No,Yes,Yes,No,Normal
+Eli,53,Male,Rural,No,Hypertension,No,No,No,Yes,Yes,Yes,Yes,No,Yes,Abnormal
+Genesis,69,Female,Suburban,Yes,Asthma,No,No,Yes,No,Yes,No,No,No,No,Normal
+Teagan,41,Female,Rural,No,Diabetes,No,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Normal
+Robin,28,Female,Urban,No,Diabetes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Suspected TB
+Lennox,27,Male,Urban,Yes,Hypertension,No,Yes,Yes,No,Yes,No,No,No,Yes,Suspected TB
+Tegan,44,Other,Rural,No,HIV,No,No,Yes,Yes,Yes,Yes,Yes,No,Yes,Abnormal
+Teagan,25,Other,Rural,Yes,Asthma,Yes,No,Yes,Yes,No,No,Yes,Yes,Yes,Abnormal
+Perry,38,Male,Suburban,Yes,Diabetes,Yes,No,No,Yes,No,No,No,No,Yes,Suspected TB
+Kit,28,Male,Rural,Yes,Hypertension,Yes,No,Yes,No,Yes,Yes,Yes,Yes,Yes,Normal
+Sydney,67,Male,Urban,No,HIV,Yes,No,No,No,Yes,Yes,No,Yes,No,Suspected TB
+Cruz,43,Female,Rural,Yes,Asthma,Yes,No,Yes,No,No,No,No,No,No,Suspected TB
+Reagan,43,Male,Urban,Yes,Asthma,Yes,Yes,No,No,Yes,No,Yes,Yes,Yes,Normal
+Oaklyn,45,Female,Suburban,Yes,HIV,No,No,Yes,No,Yes,Yes,No,No,No,Abnormal
+Indigo,35,Other,Urban,Yes,Asthma,Yes,Yes,No,No,No,Yes,No,Yes,Yes,Suspected TB
+Aubrey,23,Male,Suburban,Yes,Diabetes,Yes,No,Yes,Yes,Yes,Yes,No,No,Yes,Abnormal
+Denver,22,Female,Urban,Yes,Diabetes,No,Yes,No,Yes,Yes,No,Yes,Yes,No,Suspected TB
+Jalen,73,Female,Rural,Yes,Diabetes,No,Yes,Yes,Yes,No,No,No,Yes,Yes,Abnormal
+Linden,41,Other,Rural,Yes,Asthma,No,Yes,Yes,No,No,No,Yes,Yes,Yes,Normal
+Adrian,68,Other,Suburban,No,Asthma,No,Yes,No,Yes,Yes,No,No,No,Yes,Suspected TB
+Indigo,19,Male,Suburban,No,Diabetes,Yes,Yes,No,No,No,No,Yes,Yes,Yes,Normal
+Tristan,41,Male,Urban,Yes,Diabetes,Yes,Yes,No,Yes,Yes,No,No,No,Yes,Abnormal
+Terry,52,Female,Suburban,No,Diabetes,Yes,No,No,Yes,Yes,Yes,No,No,Yes,Normal
+Rowan,77,Other,Rural,No,Hypertension,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Normal
+Sloan,56,Other,Rural,Yes,Asthma,Yes,Yes,Yes,Yes,No,Yes,No,Yes,No,Suspected TB
+Paris,38,Other,Suburban,Yes,None,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Abnormal
+Luca,54,Female,Rural,Yes,HIV,No,Yes,Yes,Yes,No,No,Yes,No,Yes,Abnormal
+Ali,72,Female,Urban,Yes,Asthma,Yes,Yes,No,No,No,Yes,Yes,No,No,Suspected TB
+Kit,43,Male,Rural,Yes,Hypertension,No,Yes,No,No,Yes,Yes,Yes,No,Yes,Normal
+Kyle,72,Male,Urban,No,Asthma,Yes,No,No,No,Yes,No,No,Yes,No,Suspected TB
+Sol,59,Other,Suburban,No,Asthma,Yes,No,No,Yes,No,No,Yes,No,Yes,Suspected TB
+Toby,47,Female,Suburban,Yes,HIV,No,Yes,Yes,No,Yes,No,Yes,No,No,Abnormal
+Nova,32,Male,Suburban,No,Hypertension,Yes,No,Yes,No,Yes,Yes,No,Yes,Yes,Abnormal
+Vesper,75,Male,Suburban,Yes,None,No,No,No,Yes,No,No,No,No,No,Suspected TB
+Zane,27,Other,Urban,Yes,HIV,No,No,No,Yes,No,No,Yes,No,Yes,Normal
+Indigo,19,Other,Rural,Yes,Asthma,No,No,Yes,No,No,No,Yes,Yes,Yes,Suspected TB
+Dorian,77,Male,Suburban,Yes,None,No,No,Yes,No,No,No,Yes,Yes,Yes,Normal
+Zion,78,Other,Suburban,Yes,Asthma,No,No,No,Yes,Yes,Yes,No,Yes,Yes,Normal
+Skyler,59,Other,Rural,Yes,Diabetes,No,Yes,No,No,No,No,No,Yes,No,Abnormal
+Kyle,48,Female,Rural,Yes,Hypertension,No,No,Yes,No,Yes,Yes,Yes,Yes,No,Abnormal
+Toby,57,Other,Urban,No,Diabetes,No,Yes,Yes,No,Yes,No,Yes,No,Yes,Suspected TB
+Paris,69,Male,Rural,Yes,Asthma,No,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Abnormal
+Lane,57,Male,Rural,Yes,None,Yes,Yes,No,Yes,Yes,No,Yes,Yes,No,Normal
+Indigo,74,Male,Urban,Yes,None,Yes,Yes,No,Yes,No,No,Yes,No,Yes,Abnormal
+London,56,Male,Urban,No,None,Yes,Yes,Yes,No,Yes,Yes,No,No,Yes,Suspected TB
+Peyton,51,Female,Suburban,No,Diabetes,No,No,Yes,No,No,Yes,No,Yes,Yes,Suspected TB
+Shawn,44,Other,Suburban,No,HIV,No,Yes,No,No,Yes,Yes,No,Yes,Yes,Suspected TB
+Devon,68,Other,Urban,No,HIV,No,No,Yes,Yes,Yes,Yes,Yes,No,No,Abnormal
+Sydney,18,Other,Rural,No,Hypertension,Yes,Yes,Yes,No,Yes,No,No,Yes,No,Suspected TB
+Kasey,30,Male,Suburban,No,HIV,No,No,No,No,No,No,No,No,Yes,Normal
+Marlow,25,Female,Urban,Yes,Diabetes,No,No,No,Yes,Yes,Yes,No,Yes,Yes,Abnormal
+Keegan,79,Other,Urban,Yes,HIV,No,Yes,No,No,No,No,No,No,Yes,Abnormal
+Eli,63,Male,Suburban,No,Asthma,Yes,No,No,No,Yes,No,Yes,No,No,Normal
+Dana,25,Other,Rural,No,HIV,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Suspected TB
+Brett,72,Male,Suburban,No,HIV,Yes,No,No,Yes,No,Yes,Yes,Yes,Yes,Suspected TB
+Emery,64,Female,Suburban,No,HIV,Yes,No,Yes,Yes,Yes,No,Yes,Yes,No,Abnormal
+Lane,72,Other,Suburban,Yes,None,No,Yes,No,No,Yes,No,Yes,No,Yes,Suspected TB
+Ellis,34,Female,Rural,Yes,Asthma,No,No,Yes,No,Yes,Yes,No,No,No,Suspected TB
+Lark,58,Female,Urban,Yes,Hypertension,No,Yes,Yes,Yes,No,No,No,Yes,No,Suspected TB
+Peyton,47,Female,Urban,No,Diabetes,Yes,No,Yes,No,Yes,Yes,No,Yes,Yes,Suspected TB
+Shiloh,38,Female,Suburban,No,Asthma,No,Yes,No,Yes,No,Yes,Yes,No,No,Abnormal
+Dallas,54,Female,Suburban,No,HIV,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Suspected TB
+Tegan,34,Other,Suburban,Yes,Hypertension,Yes,Yes,No,No,Yes,Yes,No,No,Yes,Abnormal
+Dana,28,Male,Urban,No,None,No,Yes,No,Yes,Yes,No,Yes,Yes,Yes,Suspected TB
+Reese,66,Other,Suburban,Yes,HIV,Yes,No,No,Yes,Yes,No,No,No,No,Suspected TB
+Emery,41,Male,Rural,Yes,None,Yes,No,No,No,Yes,Yes,No,Yes,No,Normal
+Briar,24,Other,Suburban,Yes,Asthma,No,No,Yes,Yes,Yes,Yes,No,Yes,Yes,Normal
+Riley,52,Other,Suburban,Yes,None,No,Yes,No,No,No,No,No,No,No,Suspected TB
+Sasha,37,Male,Rural,No,None,No,Yes,Yes,Yes,No,No,No,No,No,Abnormal
+Emery,50,Male,Suburban,No,None,Yes,No,Yes,No,Yes,No,Yes,Yes,No,Suspected TB
+Tennessee,61,Female,Urban,No,Hypertension,No,Yes,No,No,Yes,Yes,Yes,Yes,No,Abnormal
+Blaze,32,Male,Urban,No,HIV,No,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Abnormal
+Angel,52,Female,Suburban,No,Asthma,Yes,Yes,No,No,No,Yes,Yes,No,Yes,Abnormal
+Maddox,29,Female,Rural,Yes,Hypertension,Yes,No,Yes,Yes,No,No,No,Yes,Yes,Normal
+Emery,62,Female,Rural,No,Asthma,Yes,No,No,Yes,Yes,Yes,Yes,Yes,No,Suspected TB
+Bailey,70,Female,Rural,Yes,Diabetes,Yes,No,Yes,No,No,No,Yes,No,No,Normal
+Noah,48,Male,Urban,No,Asthma,No,Yes,Yes,No,No,No,No,Yes,No,Suspected TB
+Teagan,34,Female,Suburban,No,HIV,No,No,Yes,No,No,No,Yes,Yes,No,Suspected TB
+London,50,Male,Suburban,Yes,Asthma,No,No,Yes,No,Yes,No,No,Yes,No,Normal
+Sonny,64,Female,Urban,Yes,None,Yes,No,No,Yes,Yes,Yes,No,Yes,Yes,Normal
+True,56,Female,Urban,Yes,None,No,Yes,Yes,Yes,Yes,No,No,No,Yes,Abnormal
+Toby,67,Other,Rural,No,HIV,Yes,Yes,No,Yes,No,No,No,Yes,No,Abnormal
+Gale,56,Female,Rural,Yes,None,Yes,Yes,Yes,No,Yes,No,No,No,No,Normal
+Camden,46,Female,Urban,No,Asthma,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Suspected TB
+Tyler,18,Female,Suburban,No,Diabetes,Yes,No,No,No,No,No,Yes,Yes,Yes,Abnormal
+Charlie,33,Male,Urban,No,Hypertension,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Suspected TB
+Adrian,45,Male,Suburban,No,HIV,Yes,No,Yes,Yes,Yes,Yes,No,No,Yes,Abnormal
+Harper,27,Male,Rural,Yes,None,Yes,Yes,No,No,Yes,No,Yes,Yes,Yes,Suspected TB
+Chris,41,Female,Urban,No,Asthma,No,Yes,Yes,Yes,No,No,No,Yes,No,Suspected TB
+Avery,67,Female,Rural,No,Diabetes,No,No,No,No,No,Yes,Yes,Yes,No,Suspected TB
+Teagan,18,Male,Rural,Yes,Diabetes,Yes,Yes,No,No,Yes,No,No,No,No,Suspected TB
+Parker,53,Other,Urban,No,None,No,No,Yes,No,Yes,Yes,Yes,No,No,Normal
+Alex,57,Female,Suburban,No,Hypertension,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Suspected TB
+Riley,67,Female,Rural,No,Hypertension,Yes,No,No,Yes,Yes,Yes,Yes,Yes,No,Normal
+Blake,52,Male,Rural,Yes,HIV,No,No,No,Yes,Yes,Yes,No,Yes,No,Abnormal
+Wren,38,Female,Urban,Yes,Hypertension,No,Yes,No,Yes,No,No,No,Yes,Yes,Normal
+Rylan,39,Other,Suburban,No,Asthma,No,No,No,Yes,No,No,Yes,Yes,No,Suspected TB
+Chris,70,Other,Rural,Yes,Hypertension,No,Yes,Yes,Yes,No,No,Yes,No,Yes,Abnormal
+Alex,75,Male,Rural,No,Asthma,No,No,No,Yes,Yes,Yes,No,Yes,Yes,Normal
+London,24,Other,Rural,No,None,Yes,Yes,No,No,No,Yes,No,No,Yes,Normal
+Linden,45,Other,Rural,No,HIV,Yes,Yes,Yes,No,No,No,No,No,No,Suspected TB
+Harlow,66,Male,Rural,Yes,None,No,Yes,No,Yes,Yes,No,Yes,No,Yes,Normal
+Indigo,60,Other,Suburban,Yes,HIV,No,Yes,No,Yes,Yes,Yes,No,No,Yes,Normal
+Monroe,69,Other,Urban,No,Asthma,Yes,No,No,Yes,No,No,Yes,Yes,Yes,Normal
+Kennedy,22,Male,Urban,Yes,None,Yes,Yes,Yes,Yes,No,No,No,No,Yes,Suspected TB
+Ashton,67,Other,Suburban,Yes,None,No,No,Yes,No,Yes,Yes,Yes,No,No,Normal
+Grey,56,Other,Suburban,No,Diabetes,No,No,No,Yes,Yes,Yes,Yes,No,No,Suspected TB
+Toby,22,Other,Urban,No,Diabetes,No,Yes,No,Yes,No,No,No,No,No,Abnormal
+Marlow,54,Male,Suburban,No,None,No,No,Yes,Yes,No,No,No,Yes,Yes,Suspected TB
+Jean,40,Other,Rural,No,HIV,Yes,No,Yes,Yes,No,No,Yes,No,Yes,Abnormal
+Taylor,42,Female,Suburban,Yes,Diabetes,No,No,No,No,No,No,Yes,Yes,Yes,Suspected TB
+Emerson,64,Other,Rural,Yes,Diabetes,Yes,No,Yes,No,Yes,No,Yes,Yes,No,Abnormal
+Harlow,56,Male,Suburban,No,Asthma,No,No,No,No,No,No,Yes,No,No,Suspected TB
+Skyler,62,Female,Rural,Yes,Hypertension,Yes,Yes,No,Yes,No,No,No,Yes,Yes,Suspected TB
+Hayden,57,Male,Urban,No,Diabetes,Yes,No,Yes,No,Yes,No,No,No,No,Normal
+Robin,24,Female,Rural,Yes,Asthma,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Normal
+Jesse,50,Male,Rural,Yes,HIV,No,No,No,No,Yes,No,No,Yes,No,Normal
+Valentine,66,Female,Suburban,No,HIV,Yes,No,No,No,No,Yes,No,Yes,No,Normal
+Brett,39,Female,Rural,Yes,None,Yes,Yes,No,Yes,No,No,No,Yes,Yes,Normal
+Ryan,19,Female,Rural,Yes,None,No,No,No,No,Yes,Yes,No,No,No,Normal
+Remington,48,Other,Urban,No,Asthma,No,Yes,Yes,No,No,Yes,Yes,No,Yes,Suspected TB
+Keegan,46,Female,Suburban,No,HIV,Yes,No,No,Yes,No,No,No,Yes,Yes,Normal
+Nova,21,Other,Suburban,Yes,Asthma,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Abnormal
+Briar,74,Other,Suburban,No,HIV,Yes,No,Yes,No,No,Yes,Yes,No,No,Abnormal
+Oaklyn,35,Female,Urban,Yes,Asthma,Yes,Yes,No,No,No,Yes,No,Yes,No,Normal
+Blaze,62,Male,Urban,No,Diabetes,No,No,Yes,Yes,No,No,No,No,Yes,Normal
+Remy,37,Other,Urban,Yes,None,Yes,No,Yes,Yes,Yes,Yes,No,Yes,No,Normal
+Dawson,49,Other,Suburban,No,HIV,Yes,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Normal
+Grayson,48,Female,Urban,No,Hypertension,Yes,No,Yes,No,No,No,Yes,Yes,Yes,Suspected TB
+Tristan,62,Other,Urban,Yes,HIV,Yes,No,No,No,No,Yes,No,Yes,No,Abnormal
+Jean,59,Other,Urban,No,HIV,No,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Suspected TB
+Cameron,45,Female,Suburban,No,HIV,Yes,Yes,Yes,No,No,No,Yes,Yes,Yes,Suspected TB
